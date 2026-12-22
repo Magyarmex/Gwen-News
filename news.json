@@ -1,15 +1,573 @@
 {
-  "generated": "2026-12-22T04:28:23.649759+00:00",
-  "count": 167,
+  "generated": "2026-12-22T12:12:00.125115+00:00",
+  "count": 168,
   "articles": [
     {
-      "title": "Santiago Baños se va de las Águilas del América con 15 titulos, entre ellos un tricampeonato",
-      "link": "https://www.elfinanciero.com.mx/deportes/2026/12/21/santiago-banos-se-va-de-las-aguilas-del-america-con-15-titulos-entre-ellos-un-tricampeonato/",
-      "description": "El Club América anunció la salida de Santiago Baños luego de 10 años de estar como Presidente del equipo de la Liga MX.",
-      "pubDate": "2026-12-22T03:53:40Z",
+      "title": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
+      "link": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "description": "Vox garantiza la investidura de Feijóo, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático | PNV y Junts se abstienen en la ampliación de los permisos por fallecimiento y nacimiento",
+      "pubDate": "2026-12-22T12:09:50Z",
+      "source": "El País",
+      "category": "Política",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/K6HK3BLCDRDIRPU4TBPKSNPHCA.jpg?auth=1fcfd4a6260fd7372b7b4704d8b9effd496fa5704a97134f8ed2536cba3d716b"
+    },
+    {
+      "title": "Seguir fortaleciendo la relación comercial México-EUA",
+      "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/22/seguir-fortaleciendo-la-relacion-comercial-mexico-eua/",
+      "description": "La expansión manufacturera de México responde a las fuerzas del mercado... no a políticas que generen exceso de capacidad.",
+      "pubDate": "2026-12-22T12:09:43Z",
+      "source": "El Financiero",
+      "category": "México",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xDzfMVGX4PUAldy3cbKYyi3Y_OU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PJEQJ4N4TFBNRP3JYLT3JVDDSM.jpg"
+    },
+    {
+      "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+      "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+      "description": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios",
+      "pubDate": "2026-12-22T12:09:09Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/F5JWBK34T5EHDMCVPU7NQWGSTY.png?auth=8f5aebe9787df981506ff54dce40a58891afaf36ad95c6aa0181a982843ce38b"
+    },
+    {
+      "title": "Este año el dato más curioso de la Lotería de Navidad no está en sus premios, sino en sus nuevas bolas: 3.500 horas de pura odisea",
+      "link": "https://www.xataka.com/magnet/este-ano-dato-curioso-loteria-navidad-no-esta-sus-premios-sino-sus-nuevas-bolas-3-500-horas-pura-odisea",
+      "description": "No sé si hoy tu patrimonio ha aumentado en los 400.000 euros con los que se premia cada décimo del Gordo (bueno, 328.000 una vez descontado el pellizco de Hacienda). Lo que sí sé es que hayas sido o no bendecido por los bombos de la Lotería de Navidad, hay una",
+      "pubDate": "2026-12-22T12:01:12Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/65d1fd/fabricacio-boles-loteria-bbc-packaging_2/1024_2000.jpeg"
+    },
+    {
+      "title": "Mourinho consigue lo que parecía imposible",
+      "link": "https://www.marca.com/futbol/real-madrid/2026/12/22/mourinho-consigue-parecia-imposible.html",
+      "description": "El portugués ha logrado implicar al tridente ofensivo en el trabajo defensivo, una de las grandes incógnitas antes de arrancar su proyecto",
+      "pubDate": "2026-12-22T12:00:35Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tercer premio de la lotería 2026: el 65539",
+      "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/asi-cantado-tercer-premio-loteria-2026-65539-video.html",
+      "description": "",
+      "pubDate": "2026-12-22T11:56:59Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "¿Tienes tanque de gasolina para tu empresa? Este es el trámite que debes hacer antes de 2027",
+      "link": "https://www.elfinanciero.com.mx/economia/2026/12/22/tienes-tanque-de-gasolina-para-tu-empresa-este-es-el-tramite-que-debes-hacer-antes-de-2027/",
+      "description": "El registro no constituye un permiso, sino un trámite para que los distribuidores y comercializadores puedan vender combustibles.",
+      "pubDate": "2026-12-22T11:54:09Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hDVCbIFZLnxpPbn0EpSOV1Jyfqg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VRMY2QBU6RBOXDL53IRJIIHT54.jpg"
+    },
+    {
+      "title": "Terzic se acuerda del Barcelona por la roja a Iñaki Williams",
+      "link": "https://www.marca.com/futbol/athletic/2026/12/22/terzic-acuerda-barcelona-roja-inaki-williams-video.html",
+      "description": "",
+      "pubDate": "2026-12-22T11:47:49Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Courtois se 'pasa' al pádel aliándose con un 'enemigo' como el Kun Agüero",
+      "link": "https://www.marca.com/padel/2026/12/22/courtois-pasa-padel-aliandose-enemigo-kun-agueero.html",
+      "description": "El guardameta del Real Madrid se convierte en copropietario de KRÜ Padel a través de su plataforma de inversión deportiva NXTPLAY",
+      "pubDate": "2026-12-22T11:46:18Z",
+      "source": "MARCA",
+      "category": "Tech",
+      "thumbnail": ""
+    },
+    {
+      "title": "El mismo viento que apaga una vela hace que una fogata crezca",
+      "link": "https://www.elfinanciero.com.mx/manuel-trevilla-gran-potencial/2026/12/22/el-mismo-viento-que-apaga-una-vela-hace-que-una-fogata-crezca/",
+      "description": "Cuando tratamos de proteger a los niños de cualquier daño, lesión, frustración o sentimiento negativo, corremos el riesgo de convertirlos en adultos frágiles.",
+      "pubDate": "2026-12-22T11:45:12Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/f9Ei5Cxd6D-0x6Ae2nAhhm6WM3M=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LJSJSRFHFNBSBORDDC4KEGE2XY.jpg"
+    },
+    {
+      "title": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
+      "link": "https://www.bbc.com/mundo/articles/c6lyyl574845o?at_medium=RSS&at_campaign=rss",
+      "description": "Un alumno acusado de violar a una compañera en 2022 y que debe enfrentarse a un juicio por un delito grave de violación ha podido regresar al campus este semestre.",
+      "pubDate": "2026-12-22T11:44:45Z",
+      "source": "BBC Mundo",
+      "category": "Mundo",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg"
+    },
+    {
+      "title": "YouTube ya funciona en Android Auto: qué coches son compatibles y cómo comprobar si tu móvil sirve",
+      "link": "https://www.xataka.com/aplicaciones/youtube-funciona-android-auto-que-coches-compatibles-como-comprobar-tu-movil-sirve",
+      "description": "Por fin hay confirmación sobre una de las funciones más esperadas de Android Auto: YouTube se está desplegando y Google acaba de actualizar su página de soporte detallando compatibilidad y requisitos. Así, se va materializando parte de la gran actualización pr",
+      "pubDate": "2026-12-22T11:39:00Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/f53d14/android-auto-youtube/1024_2000.jpeg"
+    },
+    {
+      "title": "El Supremo confirma la condena a Rubiales por el beso no consentido a Jenni Hermoso",
+      "link": "https://www.marca.com/futbol/futbol-femenino/2026/12/22/tribunal-supremo-confirma-condena-rubiales-beso-consentido-jenni-hermoso.html",
+      "description": "10.800 euros por agresión sexual al expresidente de la RFEF",
+      "pubDate": "2026-12-22T11:37:04Z",
+      "source": "MARCA",
+      "category": "Política",
+      "thumbnail": ""
+    },
+    {
+      "title": "Gabriel Rufián lanza un dardo a las izquierdas: \"Va a ser muy duro, vienen con muchas ganas y para quedarse\"",
+      "link": "https://www.marca.com/tiramillas/politica/2026/12/22/gabriel-rufian-lanza-dardo-izquierdas-avisa-duro-vienen-muchas-ganas-vienen-quedarse.html",
+      "description": "El político de ERC reflexiona sobre la nueva realidad política de España",
+      "pubDate": "2026-12-22T11:36:30Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+      "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+      "description": "“Una mujer no está obligada a soportar que, por el solo hecho de sentirse contentos, cuantos mantienen con ella un trato cordial la besen en la boca sin su consentimiento”, señala el alto tribunal",
+      "pubDate": "2026-12-22T11:32:41Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/M6JEQ6MJ4BBIZFEK2FCNG2HPZ4.jpg?auth=53f027ca1d7e3b3dfb93d1be179e08debd1ee738e068916e078edc1d2605079b"
+    },
+    {
+      "title": "El primer ministro británico reclama a Feijóo “respetar” el acuerdo sobre Gibraltar",
+      "link": "https://elpais.com/espana/2026-12-22/el-primer-ministro-britanico-reclama-a-feijoo-respetar-el-acuerdo-sobre-gibraltar.html",
+      "description": "Burnham recuerda “la postura histórica del Reino Unido” sobre el Peñón en una conversación telefónica con el líder popular",
+      "pubDate": "2026-12-22T11:31:18Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/ZBEPZGPX5JGYTDY5R35ZFZWSOY.jpg?auth=ca6a920be8975fdc3a2ec805beed35429061f2da992fe19bdbecb69647c98cdc"
+    },
+    {
+      "title": "Borja Sémper, portavoz del PP: \"RTVE se va a gestionar con eficiencia, no como hasta ahora\"",
+      "link": "https://www.xataka.com/cine-y-tv/borja-semper-portavoz-pp-rtve-se-va-a-gestionar-eficiencia-no-como-ahora",
+      "description": "Borja Sémper, portavoz del PP, ofrece a la plantilla de RTVE la garantía de un Gobierno eficiente, en un momento en el que el Ente se ha convertido en arma arrojadiza a causa de unos contenidos que han sido acusados de favorecer al Partido Socialista. El PP ta",
+      "pubDate": "2026-12-22T11:30:42Z",
+      "source": "Xataka",
+      "category": "Política",
+      "thumbnail": "https://i.blogs.es/85674d/descarga-5-/1024_2000.jpeg"
+    },
+    {
+      "title": "El clima no cabe en un sexenio",
+      "link": "https://www.elfinanciero.com.mx/opinion/nelly-ramirez-moncada/2026/12/22/el-clima-no-cabe-en-un-sexenio/",
+      "description": "Golpea primero a los más vulnerables, pero ya alcanza a quienes se creían a salvo. En Estados Unidos, 21 desastres climáticos costaron 50 mil millones de dólares entre enero y septiembre 2026, y desde 1980 la cuenta supera los 3.2 billones.",
+      "pubDate": "2026-12-22T11:28:09Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kSRlcwv0GEN8-eXvkMWm7JQ_dKI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GVGHOQH3OZG77EES2R2PKUTQC4.png"
+    },
+    {
+      "title": "Tom Pidcock vuelve a Jaén en busca de la Aceituna de Oro",
+      "link": "https://www.marca.com/ciclismo/2026/12/22/tom-pidcock-vuelve-jaen-busca-aceituna-oro.html",
+      "description": "El doble campeón olímpico liderará al Pinarello-Q36.5 en la clásica del próximo 15 de febrero tras finalizar segundo en la última edición",
+      "pubDate": "2026-12-22T11:19:41Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
+      "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+      "description": "Un estadounidense que le pida unos auriculares a Instinct, el asistente de IA que vive en iMessage, RCS y WhatsApp (aunque este último ya no está disponible en Estados Unidos), puede recibir desde ahora sugerencias sacadas del catálogo de Amazon. Instinct pone",
+      "pubDate": "2026-12-22T11:17:02Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/5565de/agentes/1024_2000.jpeg"
+    },
+    {
+      "title": "11076: El Gordo de la Lotería de Navidad 2026",
+      "link": "https://elpais.com/loteria-de-navidad/2026-12-22/el-gordo-de-la-loteria-de-navidad.html",
+      "description": "El primer premio cae casi íntegro en Aranda de Duero (Burgos) y deja algunas series en Cádiz, Málaga y un décimo en Plasencia (Cáceres) con 400.000 euros de premio",
+      "pubDate": "2026-12-22T11:13:48Z",
+      "source": "El País",
+      "category": "Entretenimiento",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/43ZEJOZFCNAJVFOBGAVWXX6PQU.png?auth=45f37eee12e026f0c7de22797df8e8ffd2fbb859fbcb2817990474ae5d3801fa"
+    },
+    {
+      "title": "Rentas justas, consecuencias injustas",
+      "link": "https://www.elfinanciero.com.mx/opinion/gabriel-casillas/2026/12/22/rentas-justas-consecuencias-injustas/",
+      "description": "Cuando se establece un precio máximo por debajo del nivel que equilibraría la oferta y la demanda, aumenta la cantidad de personas que desean rentar una vivienda, mientras disminuyen los incentivos para ofrecerla.",
+      "pubDate": "2026-12-22T11:12:08Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-XJjcDw7qHz19Pvnxqo9sReNTf4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CTGN2H3GJVHULPV7IVUTBZCHUA.jpg"
+    },
+    {
+      "title": "El equipo femenino del Pucela Basket reparte 8 millones de euros",
+      "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/equipo-femenino-pucela-basket-reparte-8-millones-euros-loteria-navidad-iremos-celebrar-entreno.html",
+      "description": "El número 91.256 ha sido vendido en la administración de Río Shopping, en Arroyo de la Encomienda, que distribuyó la mayoría en participaciones al club vallisoletano",
+      "pubDate": "2026-12-22T11:11:43Z",
+      "source": "MARCA",
+      "category": "Cultura",
+      "thumbnail": ""
+    },
+    {
+      "title": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+      "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "description": "Un usuario asegura haber recuperado el acceso a un portátil bloqueado por BitLocker, el cifrado de disco de Windows, con la ayuda de GPT-6.3 Astra, el modelo de OpenAI. Anjula Hettige lo cuenta en X, asegurando que el equipo, un ASUS X515EA de un amigo, pidió ",
+      "pubDate": "2026-12-22T11:04:49Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/a35d00/preboot-password/1024_2000.png"
+    },
+    {
+      "title": "2026: la abogacía ante su punto de inflexión, balance de un año decisivo",
+      "link": "https://www.elfinanciero.com.mx/opinion/juan-carlos-machorro/2026/12/22/2026-la-abogacia-ante-su-punto-de-inflexion-balance-de-un-ano-decisivo/",
+      "description": "La demanda de servicios jurídicos creció de manera sostenida, impulsada por M&amp;A, litigio, mercados de capitales e infraestructura. Detrás de esa vitalidad, sin embargo, se aprecia una erosión silenciosa de los márgenes: estructuras más senior, perfiles esp",
+      "pubDate": "2026-12-22T11:04:10Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Rh87CZQBr5sTi_4_NBuqutEhf-0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ECF7KDKODVEO7NWGUQNRHY5O6Y.jpg"
+    },
+    {
+      "title": "Premier Padel presenta su calendario para 2027: Abu Dhabi, Múnich y Durban, las novedades",
+      "link": "https://www.marca.com/padel/2026/12/22/premier-padel-presenta-calendario-2027-abu-dhabi-munich-durban-novedades.html",
+      "description": "Inicio en Abu Dhabi y España como capital mundial con 6 torneos. Una propuesta continuista y en la línea del 2026 con la confirmación de Buenos Aires, la consolidación de Londres y Sudáfrica y el cierre por cuarto año en Barcelona con el Finals.",
+      "pubDate": "2026-12-22T11:01:13Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Los nervios del poder",
+      "link": "https://www.elfinanciero.com.mx/opinion/luis-castro-obregon/2026/12/22/los-nervios-del-poder/",
+      "description": "Las filtraciones forman parte del sistema nervioso periférico del gobierno: facilitan negociaciones, anticipan resistencias, envían mensajes y permiten administrar conflictos internos.",
+      "pubDate": "2026-12-22T10:54:43Z",
       "source": "El Financiero",
       "category": "Política",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3-BkIQ7ya_GXcuBVopyCpGu5KZE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DSSXTVREN5GUDOMBRSBLHM5WV4.jpg"
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/t9Je8rCkBI85A4FeDx4MBl3-f7I=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JHPCG75RHFDKVN5QBNWLUA2IEM.jpg"
+    },
+    {
+      "title": "Alstom recibe el visto bueno a los trenes que prometen mejorar el servicio de Rodalies en Cataluña",
+      "link": "https://www.xataka.com/movilidad/alstom-recibe-visto-bueno-a-trenes-que-prometen-mejorar-servicio-rodalies-cataluna",
+      "description": "Rodalies tendrá nuevos trenes el próximo año. En total, por las vías catalanas circularán 72 unidades de los Alstom 452 el año que viene, una vez las autoridades ferroviarias han dado el visto bueno a su uso. Y es que la Agencia Estatal de Seguridad Ferroviari",
+      "pubDate": "2026-12-22T10:51:50Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/df3c81/renfe_452_a_manresa_en_proves/1024_2000.jpeg"
+    },
+    {
+      "title": "El wrapped de la seguridad social: lo que nos dejó 2026",
+      "link": "https://www.elfinanciero.com.mx/opinion/pedro-kumamoto/2026/12/22/el-wrapped-de-la-seguridad-social-lo-que-nos-dejo-2026/",
+      "description": "Cuidar no debería significar renunciar a estudiar, trabajar o desarrollar un proyecto de vida. Los cuidados son una responsabilidad colectiva y, como tal, necesitan infraestructura y financiamiento.",
+      "pubDate": "2026-12-22T10:41:26Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ULFdrymLQ-fYxEDN7JXFwdL5VL4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Y2H7SNPL45DPHBJEF65REME2HQ.jpg"
+    },
+    {
+      "title": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+      "link": "https://www.bbc.com/mundo/articles/cqy4j2zpmzxyo?at_medium=RSS&at_campaign=rss",
+      "description": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas.",
+      "pubDate": "2026-12-22T10:40:39Z",
+      "source": "BBC Mundo",
+      "category": "Mundo",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5a2/live/83b3f570-f40c-11f1-abaf-753369063a0b.jpg"
+    },
+    {
+      "title": "'El precio justo': el deportivo de 711 CV que podrías comprarte con el décimo del 'Gordo'",
+      "link": "https://www.marca.com/coches-y-motos/coches/2026/12/22/precio-justo-deportivo-711-cv-podrias-comprarte-decimo-gordo.html",
+      "description": "Un décimo del Gordo de Navidad reporta a su poseedor 328.000 euros después de impuestos. ¿Qué coche se ajusta más a ese premio soñado?",
+      "pubDate": "2026-12-22T10:39:09Z",
+      "source": "MARCA",
+      "category": "Cultura",
+      "thumbnail": ""
+    },
+    {
+      "title": "Los cuartos premios del Sorteo de Navidad 2026: 83256 y 63042",
+      "link": "https://elpais.com/loteria-de-navidad/2026-12-22/los-cuartos-premios-del-sorteo-de-navidad.html",
+      "description": "Los dos números están premiados con 20.000 euros por décimo",
+      "pubDate": "2026-12-22T10:38:21Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/CMHD3U2NPNFVBKIGMOFGAO3W64.png?auth=7e1914321b1dc253e7966b5e1d912522ee43dfb87a94541009df3233dbc89c65"
+    },
+    {
+      "title": "Segundo cuarto premio de la lotería 2026: el 63042",
+      "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/asi-cantado-segundo-cuarto-premio-loteria-2026-63042-video.html",
+      "description": "",
+      "pubDate": "2026-12-22T10:37:54Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Doncic elige a dos deportistas españoles para financiar su carrera",
+      "link": "https://www.marca.com/baloncesto/nba/2026/12/22/doncic-ayudara-financieramente-dos-jovenes-deportistas-espanoles-seleccionados-millar.html",
+      "description": "La Luka Doncic Foundation ayudará financieramente a jóvenes deportistas de 10 países diferentes, incluida España",
+      "pubDate": "2026-12-22T10:33:26Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Europa ya ha adjudicado 716 millones para tener sus propios cohetes: el último en firmar es MaiaSpace",
+      "link": "https://www.xataka.com/espacio/europa-ha-adjudicado-716-millones-para-tener-sus-propios-cohetes-ultimo-firmar-maiaspace",
+      "description": "Europa quiere fomentar la oferta de cohetes fabricados y lanzados desde territorio europeo. Por eso, en 2025 la ESA aprobó la financiación del European Launcher Challenge, un proyecto con el que se distribuirán 902,16 millones de euros entre empresas que cumpl",
+      "pubDate": "2026-12-22T10:33:00Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/61409c/maiaspace/1024_2000.jpeg"
+    },
+    {
+      "title": "Descubren la tumba de Isis-Nefert, una de las esposas del faraón Ramsés II y madre de Merenptah",
+      "link": "https://www.marca.com/tiramillas/sociedad/2026/12/22/descubren-tumba-isis-nefert-esposas-faraon-ramses-ii-madre-merenptah.html",
+      "description": "Egipto confirma el hallazgo en un pozo funerario en la necrópolis de Saqqara",
+      "pubDate": "2026-12-22T10:29:57Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Delfina Gómez va requetemal",
+      "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/22/delfina-gomez-va-requetemal/",
+      "description": "El único rubro en que el gobierno de Delfina Gómez resulta aprobado en la encuesta es en programas sociales. Lo demás, para llorar.",
+      "pubDate": "2026-12-22T10:29:53Z",
+      "source": "El Financiero",
+      "category": "Política",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/sR2y6wAIYKnJJL2icbpl0rRt-3o=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ARZZWTV2YJE5ZPGYUNYPXBGYVQ.jpg"
+    },
+    {
+      "title": "Premio Gordo de la lotería 2026: el 11076",
+      "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/asi-cantado-premio-gordo-loteria-2026-11076-video.html",
+      "description": "",
+      "pubDate": "2026-12-22T10:27:09Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Un fallecido y tres rescatados a 2.000 metros de altura: aunque no lo parezca, la Sierra del Guadarrama sigue siendo muy peligrosa",
+      "link": "https://www.xataka.com/magnet/fallecido-tres-rescatados-a-2-000-metros-altura-no-parezca-sierra-guadarrama-sigue-siendo-muy-peligrosa",
+      "description": "El domingo 20 de diciembre, a las cuatro de la tarde, había 10,5 °C en el Retiro. A esa misma hora, la estación de AEMET del puerto de Navacerrada, a 1892 metros, marcaba −1,5 °C. Fue más o menos entonces cuando saltó el aviso de que tres jóvenes de Valdemoro ",
+      "pubDate": "2026-12-22T10:23:00Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/0604c5/images-3-_converted/1024_2000.jpeg"
+    },
+    {
+      "title": "Salud digital en 2027",
+      "link": "https://www.elfinanciero.com.mx/opinion/de-jefes/2026/12/22/salud-digital-en-2027/",
+      "description": "Durante 2026, la frontera entre la jornada laboral y el descanso se volvió difusa para millones de colaboradores. Ante ello, las empresas con visión de futuro reconocen que la eficiencia no surge de mantener pantallas encendidas todo el tiempo, sino de diseñar",
+      "pubDate": "2026-12-22T10:17:57Z",
+      "source": "El Financiero",
+      "category": "Ciencia",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kVjCZIuOQGeOBr2MuSdmut-XoIg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/2W6FTHJBWZBONBMMXEMCNL4IOM.jpeg"
+    },
+    {
+      "title": "41078: Segundo premio de la Lotería de Navidad 2026",
+      "link": "https://elpais.com/loteria-de-navidad/2026-12-22/segundo-premio-de-la-loteria-de-navidad.html",
+      "description": "Los personas afortunadas con este número reciben 125.000 euros por cada décimo premiado en el sorteo",
+      "pubDate": "2026-12-22T10:13:42Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/AU6SOAUDLBHC5H2MWFXFU4XNP4.png?auth=18f9fd434a8f7c384e2ee96c2ffafd7183e4c1900dafa30f4cfc5eda22cae462"
+    },
+    {
+      "title": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido",
+      "link": "https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido",
+      "description": "Edenred ha comunicado por correo electrónico a sus clientes que desconectará de forma temporal \"parte de sus aplicaciones y plataformas durante los periodos de menor actividad\", concretamente las noches y los fines de semana, como medida preventiva ante el aum",
+      "pubDate": "2026-12-22T10:10:50Z",
+      "source": "Xataka",
+      "category": "Cultura",
+      "thumbnail": "https://i.blogs.es/25d377/edenred-persiana-xtk/1024_2000.jpeg"
+    },
+    {
+      "title": "Meta ahora permite que conectes tu Muse con el de tu familia, amigos o compañeros para que se coordinen entre ellos",
+      "link": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
+      "description": "Que la IA pase de responder preguntas a encargarse de nuestras gestiones en segundo plano era el primer paso de Muse de Meta. El siguiente consiste en sacar a su agente de la esfera individual para ponerlo a hablar con los agentes de nuestros allegados: la nov",
+      "pubDate": "2026-12-22T10:09:00Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/dae899/muse-meta-conectados/1024_2000.jpeg"
+    },
+    {
+      "title": "Los mexicanos ahorran para el retiro, pero no diversifican su patriminio",
+      "link": "https://www.elfinanciero.com.mx/opinion/jeanette-leyva/2026/12/22/los-mexicanos-ahorran-para-el-retiro-pero-no-diversifican-su-patriminio/",
+      "description": "Los mexicanos siguen teniendo una asignatura pendiente: aprender a construir patrimonio más allá del ahorro para el retiro y, sobre todo, diversificarlo.",
+      "pubDate": "2026-12-22T10:07:17Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/vF5lLi6KLrN8G3V69AT-lMBYfoY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4H3THFJTTFHCHLNQMUGY7SSHZM.jpg"
+    },
+    {
+      "title": "César Millán, entrenador de perros: “El perro conoce el mundo a través del olfato, después de los ojos y después de los oídos, pero cuando llegamos a casa hacemos justo lo contrario”",
+      "link": "https://www.xataka.com/magnet/cesar-millan-entrenador-perros-perro-conoce-mundo-a-traves-olfato-despues-ojos-despues-oidos-cuando-llegamos-a-casa-hacemos-justo-contrario",
+      "description": "Cada vez que llegamos a casa y nuestro perro corre hacia nosotros, tendemos a saludarlo como si lleváramos días sin verlo. Le hablamos, lo acariciamos y celebramos su entusiasmo. Para César Millán, el popular entrenador conocido como el “encantador de perros”,",
+      "pubDate": "2026-12-22T10:03:58Z",
+      "source": "Xataka",
+      "category": "Ciencia",
+      "thumbnail": "https://i.blogs.es/732b17/petey_australian_shepherd/1024_2000.jpeg"
+    },
+    {
+      "title": "Desarticulado en Ciudad Real un grupo que pasó por ecológicos más de 8,5 millones de kilos de ajos y cebollas y ganó 9,5 millones de euros",
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/desarticulado-ciudad-real-grupo-que-paso-ecologicos-8-5-millones-kilos-ajos-cebollas-gano-9-5-millones-euros",
+      "description": "El sello ecológico tiene un valor añadido muy importante en los productos que nos encontramos en el supermercado, puesto que cuestan más dinero y ofrecen unas características muy atractivas. El problema es que esto también se convierte en un objetivo para el f",
+      "pubDate": "2026-12-22T10:01:26Z",
+      "source": "Xataka",
+      "category": "Economía",
+      "thumbnail": "https://i.blogs.es/20f2c4/cebollas/1024_2000.jpeg"
+    },
+    {
+      "title": "Lepas tiene un as en la manga para 2027: una inteligente tecnología cero emisiones para retar a Toyota, Kia y Hyundai",
+      "link": "https://www.xataka.com/movilidad/lepas-tiene-as-manga-para-2027-inteligente-tecnologia-cero-emisiones-para-retar-a-toyota-kia-hyundai",
+      "description": "Lepas traerá su tecnología eléctrica de rango extendido al Lepas L6. Es uno de los detalles que nos confirmaron durante la toma de contacto de este coche. Y no será el único. El futuro Lepas L4, el pequeño de toda la familia y uno de los coches en el que tiene",
+      "pubDate": "2026-12-22T10:01:14Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/a61995/lepas-l6-accion-v2-65/1024_2000.jpeg"
+    },
+    {
+      "title": "Los mejores modelos de IA empiezan a no salir a la venta: para usarlos hay que recibir una invitación",
+      "link": "https://www.xataka.com/robotica-e-ia/mejores-modelos-ia-empiezan-a-no-salir-a-venta-para-usarlos-hay-que-recibir-invitacion",
+      "description": "OpenAI tiene un modelo que supera en sus propias pruebas al mejor que vende. Se llama GPT-Ada y solo lo podrá usar un grupo reducido de empresas y centros de investigación, dentro de un programa llamado Voyager. Quien paga ChatGPT, sea el plan Go, o el Plus o ",
+      "pubDate": "2026-12-22T09:53:41Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/f6f2c7/modelos/1024_2000.jpeg"
+    },
+    {
+      "title": "¿Con qué ahorro se financiará la inversión?",
+      "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/22/con-que-ahorro-se-financiara-la-inversion/",
+      "description": "La inversión sigue creciendo en México. En el tercer trimestre aumentó 6.2 por ciento anual y sumó dos trimestres al alza después de seis de caídas.",
+      "pubDate": "2026-12-22T09:47:09Z",
+      "source": "El Financiero",
+      "category": "México",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/0cPvgE7MoR1721BMYClPCZD2NxQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AVTUKACNYRDUBAIDB6VHNT5WRE.jpeg"
+    },
+    {
+      "title": "La violencia política se adelanta a las urnas: México entra en la carrera electoral de 2027 bajo amenaza - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTF9SWjhKbG1FekRCSXlCcjRUVDBzWGoyNy1UeFg3czk1OU1wV3V1My1Gb1p4cFFBQVZjenFwTzhRY3hiT0JOODdVZWhpTnR6WVhiQUtucUFCYk5nMU1ERWFib2N4aWRDbWpuZ2xBODNDdmFSeWt0YTZQMmFQWmVPeVFCUkViOVdDSHluQk9tNVlsNldFb0VJdEtQMGU3TXVaMkxpUVdxclJRY21nM1RGcFBJX1pZaW1zQmlteVNpM2VxRC1Gekhtazh0T2Rta0tvb1RkVW4yVDF5MjJnZlHSAfIBQVVfeXFMTlNZVEp5clJjX20zOWxoS0J5LUFfY1NHNnllMWFFQUNNZTlYMlNhS1F5Y05OYS1rN3JaUmU4SDF1LUVWTC1va0F2TDR4Q3Y4XzlxOEdNRVBVV2ZDaXlyNnFwTHNySTAzODRsbVlQZXl1YURrR0ozd2JWQWViaENmV0piVGFZcUJidWxkY2dwWF80cnFJMk5Kd1RGOFBORURLYkVUd1NyREZPYS1MZWxqWVgteEtJbGdpZjA0TzJWdXBKVk9wUnNJTW9lVUFTSm00NnRJeXB0MTVneUlVUExzX3laMHVubEE1ZEc2UlJtUENvdXc?oc=5",
+      "description": "La violencia política se adelanta a las urnas: México entra en la carrera electoral de 2027 bajo amenaza&nbsp;&nbsp;EL PAÍS",
+      "pubDate": "2026-12-22T09:30:00Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
+      "title": "El último aplauso - El Informador",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1RIUDhMM1g3dVdwekpjRjhranRyTzl1d0NHVWhqZ2I4SmdyYnpjYWRWOVNhTkc2QWdiM2VKRlNzNWc1SEQyeFFSMVI4MTBtRDVoVXg3SVQwakg3elJCZnl3SGV5aTZfM29BNnR5elRWeGpNNzNkR3pSbkkyd1lhTnU5S2gwbjRqN0tz0gGQAUFVX3lxTE0wOVE3bFdDSGxtcmd6RE5TUGZSSU4wV2ZpcGdVNHM2VzR5dVFSOGszcTZDR2xONkthSmt6UXI2N0U4c1pCMDM2eGlDT2JCMElTN1M3S2NPbjQ5ZHZmY2d2dU9KVUkwclk2bVBnenRXN2Z5SkRxRk1PcF9pS0hLUk1DeDJzZlVPSl9PaloyalByVQ?oc=5",
+      "description": "El último aplauso&nbsp;&nbsp;El Informador",
+      "pubDate": "2026-12-22T08:47:20Z",
+      "source": "Google News",
+      "category": "Entretenimiento",
+      "thumbnail": null
+    },
+    {
+      "title": "¿Baja la tensión por el T-MEC? Anticipan más dinamismo en fusiones y adquisiciones en México en 2027",
+      "link": "https://www.elfinanciero.com.mx/economia/2026/12/22/baja-la-tension-por-el-t-mec-anticipan-mas-dinamismo-en-fusiones-y-adquisiciones-en-mexico-en-2027/",
+      "description": "La infraestructura en el sector energético será una de las grandes promesas.",
+      "pubDate": "2026-12-22T08:11:41Z",
+      "source": "El Financiero",
+      "category": "México",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/s88MKWHed6-yE-0NUc4TSnes3Vc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BM24B4HAAJCULIWD26M5AYP5ZA.jpeg"
+    },
+    {
+      "title": "Cambios a la Ley Minera detienen 43 mil millonres de dólares de inversión",
+      "link": "https://www.elfinanciero.com.mx/empresas/2026/12/22/cambios-a-la-ley-minera-detienen-43-mil-millonres-de-dolares-de-inversion/",
+      "description": "El Senado abrirá en enero de 2027 un diálogo para revisar la reforma de 2023.",
+      "pubDate": "2026-12-22T07:50:21Z",
+      "source": "El Financiero",
+      "category": "Política",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/8LfLZBeFetCSL11y8ngIZW7Wal4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GMODPKDGCRBBDEX6CB7DKGMS24.jpg"
+    },
+    {
+      "title": "México ante el proteccionismo de Trump: los retos de la política industrial - La Jornada Zacatecas",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGdfVTJfU3owWmNkRkhodllNc0lsUUVqZjBJdWpMVDhaNXE4T0VmNEY5X3VxRHhFQTFnR2ZxQWc4VEZMTFE2WnFfZnk0bXRnX3BzcG5QN2lmN2ZKUEM5NmdfTmJVTzVVdGktZk93WUE5M1lpM0JoYTBMYmhNQkVuN2dSU0EwYm5ySUNoMXhlT3Y2NnNpdGJsbERfaXZoYU11RHlr?oc=5",
+      "description": "México ante el proteccionismo de Trump: los retos de la política industrial&nbsp;&nbsp;La Jornada Zacatecas",
+      "pubDate": "2026-12-22T07:45:01Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
+      "title": "El sorteo de la Lotería de Navidad 2026, en imágenes",
+      "link": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
+      "description": "El Teatro Real acoge el Sorteo Extraordinario de Navidad, una cita que reparte 2.870 millones de euros y que premia con 400.000 euros cada décimo de El Gordo",
+      "pubDate": "2026-12-22T07:33:41Z",
+      "source": "El País",
+      "category": "Cultura",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/272P6LZWX5HD5JY6ZT4GWJUO64.jpg?auth=0ca4515a5694ea76b5ea4dccb665fb4beb39f69edda59be8be3f64cad8749810"
+    },
+    {
+      "title": "Destaca Cancillería balance positivo de México en política exterior - El Porvenir",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXotTHRMM2FMdFFDcE9xR1FLUlJWMEdQM3ptMmFKQkpWYmdnU0dhb3JXZDRCd0FNZW90YlVPZVBrbVk5b2NYYmpuU2M5VE1KWDBxSnhGZWVlS2lnRjRWek9VdExGZjl1MW9iejE0LVlWSnN5ekJDYmpjYTNwV3VxbXpjYWtZckh2dUFmQ0w0SGstNkIzTlFrTVNJLS1wbGhSNnRwWDJZOWRTQdIBrwFBVV95cUxNRl9TdVZUQ2dxUm16MUlfcnZBMXFuTXZqTnNVTmNibW5lNzZWLXdPQWk4RVV0X3N6aFJyaHdEVDdQM3V2cUZVS1FHSTNNU3BpVHA0a0ZzcGpqSmZwOXZ6MDkxdFIzRVRxRTQzajFqLVhCdkFNUGZCeEdldEEwR0gtdU5YaXpHbmJNVk5MNHBrU3pSVXFFT1NaVVNna1p2cWNHYVBYV01XUVVjOWZMYW5Z?oc=5",
+      "description": "Destaca Cancillería balance positivo de México en política exterior&nbsp;&nbsp;El Porvenir",
+      "pubDate": "2026-12-22T06:40:00Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
+      "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
+      "link": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
+      "description": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\".",
+      "pubDate": "2026-12-22T04:50:36Z",
+      "source": "BBC Mundo",
+      "category": "Mundo",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
+      "title": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
+      "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
+      "description": "Nuevo episodio del pódcast ‘Entre datos, con Kiko Llaneras’, sobre si merece la pena jugar a la Lotería de Navidad, qué hacen quienes ganan y quién ha conseguido ganarle al azar",
+      "pubDate": "2026-12-22T04:45:01Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": null
+    },
+    {
+      "title": "“Lo peor que me ha pasado en la vida es que me toque el Gordo”: la miniserie que recuerda la pesadilla navideña de Villamanín",
+      "link": "https://elpais.com/television/2026-12-22/lo-peor-que-me-ha-pasado-en-la-vida-es-que-me-toque-el-gordo-la-miniserie-que-recuerda-la-pesadilla-navidena-de-villamanin.html",
+      "description": "Un documental en tres episodios ya disponible en Movistar Plus repasa la historia de un premio que dividió a todo un pueblo",
+      "pubDate": "2026-12-22T04:30:01Z",
+      "source": "El País",
+      "category": "Entretenimiento",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/PXLH67655RGX7CLC625K6IHVOQ.jpg?auth=a6e4860c2f274eb4806b0e159e039a095b3f65fdc41d2da2c454efaf43e0a2c1"
+    },
+    {
+      "title": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+      "link": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+      "description": "El PP tacha al ex fiscal general de corrupto. El PSOE cree que los populares tratan de distraer la atención de las negociaciones con Vox y la condena por el ‘caso Kitchen’",
+      "pubDate": "2026-12-22T04:30:01Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/FG44WEVXBNB2TJ2BVCGZ4RFBZQ.jpg?auth=278eb6fa8b428297cb609966feba07a556d30fe462732d0897b416b52ae19d32"
+    },
+    {
+      "title": "De Dominique Pelicot a Philip Young: ¿qué lleva a un hombre a drogar, violar y ofrecer a otros a sus parejas?",
+      "link": "https://elpais.com/sociedad/2026-12-22/de-dominique-pelicot-a-philip-young-que-lleva-a-un-hombre-a-drogar-violar-y-ofrecer-a-otros-a-sus-parejas.html",
+      "description": "La creencia absoluta en la impunidad, el pacto de silencio con otros agresores, la tecnología o la pertenencia a un grupo son algunas de las claves que dan expertas e investigaciones",
+      "pubDate": "2026-12-22T04:30:01Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/PJPLV6J4C5BDDIBEMENDERSXKI.jpg?auth=63df77cb3766f88ed1f24f439249101d2a61db16ee8f4ada61d71377f84b9223"
+    },
+    {
+      "title": "Un indulto que no debería firmarse",
+      "link": "https://elpais.com/espana/2026-12-22/un-indulto-que-no-deberia-firmarse.html",
+      "description": "El derecho de gracia es una facultad excepcional, pensada para atemperar el rigor de la ley en casos que lo merezcan, no para que el Ejecutivo libere de las consecuencias penales a quien él mismo eligió para el cargo",
+      "pubDate": "2026-12-22T04:30:01Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/FJOCYTSOKVGRJPL5ZG7J4BZGOY.jpg?auth=8b2b443238232a206718043a8a8424a2df2d15eeff9b1c72a2e14d241fee9ee9"
+    },
+    {
+      "title": "Un indulto con causa",
+      "link": "https://elpais.com/opinion/2026-12-22/un-indulto-con-causa.html",
+      "description": "Lo producido en esta causa, es la confrontación de dos modos de entender y practicar el tratamiento del material probatorio en la justicia penal",
+      "pubDate": "2026-12-22T04:30:01Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/3WTWFLI2NJGGDLAETHYKR3ODTM.jpg?auth=8374cd7a053441c15cbba3dfb4da0240f882ed496f4dfdaf9967782a27972c0c"
     },
     {
       "title": "Gabinete de Seguridad del Gobierno de México informa acciones relevantes del 18, 19 y 20 de diciembre de 2026 - Talla Politica",
@@ -21,85 +579,22 @@
       "thumbnail": null
     },
     {
-      "title": "‘Santa, que no se te haga tarde con los regalos’: Horarios del Metro y Metrobús el 24 y 25 de diciembre",
-      "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/21/horarios-del-metro-metrobus-tren-aifa-suburbano-y-el-insurgente-para-nochebuena-y-navidad-24-y-25-de-diciembre/",
-      "description": "Conoce los horarios de todos los servicios de transporte para Nochebuena y Navidad.",
-      "pubDate": "2026-12-22T03:37:01Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/XPzPitRC0ZiwMLbDHUxeUaIW9Ek=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VCDES4QULNDCVJYX3WS3VJBZXA.jpeg"
-    },
-    {
-      "title": "Muere Richard Portnow, actor de ‘Los Soprano’ y ‘Cambio de hábito’: Se habría quitado la vida a los 79 años",
-      "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/muere-richard-portnow-actor-de-los-soprano-y-cambio-de-habito-se-habria-quitado-la-vida-a-los-79-anos/",
-      "description": "Richard Portnow fue encontrado muerto a consecuencia de una herida presuntamente auto infligida.",
-      "pubDate": "2026-12-22T02:31:24Z",
-      "source": "El Financiero",
-      "category": "Entretenimiento",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AXVqfx6WAGnx0tBjsXxqrjxMaZY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JDLLN3R7UZGJLHIHN3H3VLIQYM.jpeg"
-    },
-    {
-      "title": "Ejército desarticula célula del CJNG tras emboscada en Michoacán: Hay un militar y tres criminales muertos",
-      "link": "https://www.elfinanciero.com.mx/estados/2026/12/21/ejercito-desarticula-celula-del-cjng-tras-emboscada-en-michoacan-hay-un-militar-y-tres-criminales-muertos/",
-      "description": "Un militar fue asesinado y otro resultó herido tras una emboscada del CJNG en Michoacán.",
-      "pubDate": "2026-12-22T02:23:52Z",
-      "source": "El Financiero",
-      "category": "México",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/LdudIFbrpQVWwDkm7qeVaDkUyQg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JG5O4272ABBXTJ22NIXG5WLRVU.jpeg"
-    },
-    {
-      "title": "‘Se le complica el viaje a Santa Claus’: Hay escasez de gasolina en nueve estados de México",
-      "link": "https://www.elfinanciero.com.mx/economia/2026/12/20/escasez-de-gasolina-en-mexico-que-estados-tienen-problemas-de-suministro-antes-de-navidad/",
-      "description": "Los problemas de suministro de combustibles no son exclusivos de la temporada decembrina, advirtieron los expertos.",
-      "pubDate": "2026-12-22T02:17:49Z",
-      "source": "El Financiero",
-      "category": "México",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/213ha56DzZbExuHKpGlkhlerBmY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/2XK3KS42C5CKJH3ZMEGSSQW2TM.jpeg"
-    },
-    {
-      "title": "‘¿Otro Venezuela?’: Así fue el plan de Groenlandia para evitar repetir la historia de Maduro con EU",
-      "link": "https://www.elfinanciero.com.mx/mundo/2026/12/21/otro-venezuela-asi-fue-el-plan-de-groenlandia-para-evitar-que-eu-capturara-a-su-presidente/",
-      "description": "El plan de contingencia de Groenlandia se originió tras la captura del presidente venezolano Nicolás Maduro.",
-      "pubDate": "2026-12-22T02:10:20Z",
-      "source": "El Financiero",
-      "category": "Política",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2UBJjka-FJn-eCU5y5oJ_QAoMZo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IT6GMCFIHFHMNDSZUH7MRHEQNY.jfif"
-    },
-    {
-      "title": "Ejército desarticula célula del CJNG tras emboscada en Michoacán: Hay un militar y tres criminales muertos - El Financiero",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSU82cTlqN2dmN2hfX0FmMFhxSWl6U3FWT2E3ZC1MWWdDVEVuTk4wZlV6SXV1ZUd1NC1pbzBoM1FyZ1FQWjlqdmFDa3h6SWc1aVFvY2JQZXprVDNjQ3hlTk9EYjRQb3JiMWxEajBzbHZ2RV9aRm81UGxBaDRaSHUxZ3lUd3lEWndlRTVNZGNrOVM1LUJncV9XcXZ4SDc0Ql9TZ2ZqVHBjS2todDRNcFFNeVlabWp5MHhSUFluZjBFUF91U3huMVc0c3ZVeUVzNzNhd2hGVTIwZWxpSUJQUFhWUWRLc2Y0eUNjVzVQYnBB?oc=5",
-      "description": "Ejército desarticula célula del CJNG tras emboscada en Michoacán: Hay un militar y tres criminales muertos&nbsp;&nbsp;El FinancieroEl Ejército Mexicano desarticuló una célula delictiva del “Cártel Jalisco Nueva Generación” y aseguró armamento&nbsp;&nbsp;Gob MX",
-      "pubDate": "2026-12-22T01:50:00Z",
-      "source": "Google News MX",
+      "title": "Canciller Roberto Velasco califica como positivo el balance de la política exterior de México en 2026 - XEVT",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkd2a09lR2ExbmUtYmU3QlFmWTU1Y2ViMXJDa0tNN1FRcGY5MGxkckxhTnkxTlNTYTdxc1c1TDN1MUZtaE4takFGMlduQ2tfRkowS3dDcFR1YUMzUkpMQzM2U3hGTXllN0JlM0tuTU13bmdNTDlfWXFUdmY0Q1RCSUR5NllFRngyU1FuRzVFTXZBX1ZCYTA4X01RczNGLWl6Z2N5TjJnYlNvNWNsZlU3RkZjX1RkS0pNTWZQejhRWTNlOXJMb2c4VEFiLWlIRzVuaTJNRg?oc=5",
+      "description": "Canciller Roberto Velasco califica como positivo el balance de la política exterior de México en 2026&nbsp;&nbsp;XEVT",
+      "pubDate": "2026-12-22T03:40:00Z",
+      "source": "Google News",
       "category": "México",
       "thumbnail": null
     },
     {
-      "title": "Por apología del delito en novela de vampiros aprehenden a escritor en Guadalajara - El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb01TZndMbkFWVDlPVTFvZXgyRFlrbFFuRnU1LVhQak9ROFA3QVBsTk1fUFM1X0FRUFplR0h4VmNZSnc5azItdG1aOEVuSEIxd094MUlJV2dmMkVMT2RZVnNpc2NSRWxHazJ1OEprWmdmZi10NEUtUHBsd0hraHNkUEs5VDVIQWFGWm1tM2RaQUMyNDRCYU5rRkJCWmIzZDJuOWdmek1GRTBEZjk2UF9rZXlWQld6dWJKVXA4VnZKUkpWUU5TM05PbWZ2THJ4U0JWX0pBNzlhNUrSAewBQVVfeXFMTkNGUjBLdHo0cEFfNmczWmp0TTFoLWJURVRLcTI1U05MeTRTdHBkd29mUUdfSV9GRjFKWXZrSF9KemNhYXM5SjRIRHVGczBaWjdvZF9xQy0xc29tSE9FVlcxQmplWDMxak9EVVhoczBGeFRONjBXemRydWRzV3lOX1kyeHNseXdqNkhkUXlBemNfcWxoVjM4N3BCMHVFWl9YRFIzWXU0UkNidjVzUU1HbHhXTTFGZUVxYlVXdWRnQUt2Q3dUNkpKeS1IOUtycnRNdW9fWVNwZmJINEtQbWxzUExFN0o4dXotTnVQaXU?oc=5",
-      "description": "Por apología del delito en novela de vampiros aprehenden a escritor en Guadalajara&nbsp;&nbsp;El UniversalDetenido en México el autor de una novela de vampiros porque un hombre mató a una mujer tras leer su libro&nbsp;&nbsp;EL PAÍSAutoridades de Jalisco acusan",
-      "pubDate": "2026-12-22T01:39:00Z",
+      "title": "Detenido en México el autor de una novela de vampiros porque un hombre mató a una mujer tras leer su libro - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdnQtdkNzU3BzUERINk1DTFB5X3NpRFQ2NjdnVWZiVTROTS1RYWxIZ2J0T3V5V01CNnk2aGFreGdzWEJZa3E3cWtUcEJULUdxWXluRGFZMFN5VGRaMmpjbVZqYmNya0lCM2pSMXNXMms0c2l4NGFPd3ZWbE44SjFjSHRXTGswMHdjenJ3Q293MncwRG5DR0Vha1lzTlk1ZlJSQjlTM000bDlZbGxyTi1wbVVYaVlIUG1rQWhMTVZnSUpsb3VOaE9EM0E3UlBIZW9uZDRNcWxwNHlGOXZVZExrckt30gH2AUFVX3lxTE5EN0R5dE92ajJfeG9vVDEwb080dy1GQWl6Vm41VDIyOEVhMld4cjFDaURiNGhhMjFtYTVxYXZrSzRxbVFxZnl4cUZxOU5Tdi1jSU9Yc2RJRGRzeTJjUVdwcmJ1Um44X2dHRnhGdDVrR21aamVBV1JaTmp6NFNMTUdGb2ZNVjFNOS1yWDdEb0pjY3dGS3Y1bHYwUVU2dXM0eHJTZ0NDNTdKMW1iZERSV3AyNUR3WmZxQ0JrZkliWjkwZ1VGTmVwa2hQZUFQOFBkZk9ma1Z2ZUFmS2RrT2pYUUVONGhScVdUZEtpcWpfYXkxLTd1OWZpQQ?oc=5",
+      "description": "Detenido en México el autor de una novela de vampiros porque un hombre mató a una mujer tras leer su libro&nbsp;&nbsp;EL PAÍSDetienen y procesan a escritor en Jalisco por presuntamente inspirar un feminicidio por su novela \"Expediente Is 34:14\"&nbsp;&nbsp;Info",
+      "pubDate": "2026-12-22T02:03:29Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "Destaca Corporativo Kosmos beneficios de snacks funcionales",
-      "link": "https://www.elfinanciero.com.mx/empresas/2026/12/21/destaca-corporativo-kosmos-beneficios-de-snacks-funcionales/",
-      "description": "Los snacks funcionales podrían dejar de ser un segmento especializado para consolidarse como una alternativa cotidiana dentro de la alimentación.",
-      "pubDate": "2026-12-22T01:27:21Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/OE_jNUU7zPHdSA3sspnyRLywmnQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YWJTEEVIDZG2FIYVNMMQLSBR3Q.jpeg"
-    },
-    {
-      "title": "Alondra de la Parra respalda a víctimas que señalaron a su papá por abuso sexual: ‘Merecen ser escuchadas’",
-      "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/alondra-de-la-parra-respalda-a-presuntas-victimas-que-senalaron-a-su-papa-por-abuso-sexual/",
-      "description": "Alondra de la Parra compartió un video donde hace mención al caso donde acusan a su papá por delitos de índole sexual.",
-      "pubDate": "2026-12-22T01:24:30Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/qIFK_VGx7oyIWgXnkAn2GBowhr0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/D7IFNIGZ7ZBKZERISHKVG6EDKI.jpg"
     },
     {
       "title": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
@@ -111,157 +606,31 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fca2/live/4ffc8130-fda7-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Delfina Gómez encabeza Mesa de Paz en El Oro; revisan avances en seguridad del Edomex",
-      "link": "https://www.elfinanciero.com.mx/edomex/2026/12/21/delfina-gomez-encabeza-mesa-de-paz-en-el-oro-revisan-avances-en-seguridad-del-edomex/",
-      "description": "La Mesa de Paz tiene el objetivo de revisar los avances en seguridad, bienestar.",
-      "pubDate": "2026-12-22T00:41:22Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9RLtpXqB96n3pQ-I3BW5IB205lY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MOSEOWZ2DFDF5E67UTYNQODFNU.jpeg"
-    },
-    {
-      "title": "Papa León XIV desea visitar México, pero no hay fecha definida: Claudia Sheinbaum - Quinta Fuerza",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1JhcEpBUFpXeS14QXlMNVk5M1lQbHJVU0VZb1hJQVZvdjlZQzVTRVpRWE5VSXNpaFd1bERXcFVmV1JIZXZ1c09NRDRwbF9ncE4zd0M2NTJFU3o1OV84X3owT0dzZk8tYnJTZU9rdllLeWhIMHp2dUlaMlU4LXNncGV2WUREN0RDRDVXVzVWcm1xQm9yY3h3c3NZVUN5azR5bC1yeEpHQQ?oc=5",
-      "description": "Papa León XIV desea visitar México, pero no hay fecha definida: Claudia Sheinbaum&nbsp;&nbsp;Quinta Fuerza",
-      "pubDate": "2026-12-22T00:28:30Z",
-      "source": "Google News",
+      "title": "Enfrentamiento en Indaparapeo, Michoacán, deja tres integrantes del CJNG abatidos y un militar muerto - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjRMS0FkbzhvLVFsLUdwdmFuQmRVLUFoRWVhR3h0X216XzBYUklzS0JCcXVSQ1NiX1paenVjN1VDa0d6MzlNeE5yeWVDTGVuekthMVhiUmxya3pSdG5ITlNZTWQ0M0RjR0hkMXpmajR1cHdfWHFxZHowaWFDU3ROSDc1cXY1SmhCZ0VWOWZ5bjRBNTlJd0trYmRYX2p3bGcyN2RIM1VseGlNUEtUdEZPNU80Vjl0Y3dXSGpuYVB4dk81aTFmVGRSLVdoZFZmUktJNVU3OWhvaWE0S2VuZngzX1hzQ2JRZGtRTFE?oc=5",
+      "description": "Enfrentamiento en Indaparapeo, Michoacán, deja tres integrantes del CJNG abatidos y un militar muerto&nbsp;&nbsp;La JornadaEl Ejército Mexicano desarticuló una célula delictiva del “Cártel Jalisco Nueva Generación” y aseguró armamento&nbsp;&nbsp;Gob MXEjército",
+      "pubDate": "2026-12-22T00:26:00Z",
+      "source": "Google News MX",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "Neymar renueva con el Santos",
-      "link": "https://www.marca.com/futbol/2026/12/22/neymar-renueva-santos.html",
-      "description": "La estrella brasileña prolonga su contrato hasta el 31 de diciembre de 2027",
-      "pubDate": "2026-12-22T00:24:53Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Extraditan a México a Erika ‘N’, suegra y presunta feminicida de Carolina Flores, exreina de belleza",
-      "link": "https://www.elfinanciero.com.mx/nacional/2026/12/21/feminicidio-de-carolina-flores-exreina-de-belleza-extratidan-a-erika-n-su-suegra-a-mexico-desde-venezuela/",
-      "description": "A ocho meses del feminicidio de Carolina Flores, Erika 'N', quien fuera su suegra y su agresora, fue extraditada desde Venezuela.",
-      "pubDate": "2026-12-22T00:19:10Z",
-      "source": "El Financiero",
-      "category": "México",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iHu7XghqgL_oG0zSWCIpYkObMsU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6TAFF4HITRDGHFFYXOCWOTLUMM.jpg"
-    },
-    {
-      "title": "Un campeón del mundo entre rejas",
-      "link": "https://www.marca.com/futbol/album/2026/12/22/portadas-dia.html",
-      "description": "Así vienen las primeras páginas de este martes 22 de diciembre de 2026.",
-      "pubDate": "2026-12-22T00:10:25Z",
-      "source": "MARCA",
-      "category": "Cultura",
-      "thumbnail": ""
     },
     {
       "title": "México exige investigación por fallecimiento de Ricardo Rojas-Morales; ICE suma 19 casos - La Jornada",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRTJ1NzRjYVdrOTl3Q3o1MU1fVUlPQmRKMk5pMF9OUGlPY0tUQ0lmY3R1cnNoR0FNcks2WTBlYnhVU3d5bTBMdmFOR1ctLTVqVlBZWjdyVDl2ZnR2OWdpVW5OQi16U3YzODcwZ25PNXlMNVVZTG1yYXJkRkpYWTdoWjdJbHVlc3k4QkQtbTFhdUpJNUVGVWtFUnVRQ1lycFBGNDlwMzl0MEhaRklGUW5WTDRxYnBsX2tUbkJEUlNzU1BPMnJQVEVHc0VNRGZ3aHJjT2VITjlGaXpXVHpSR3VFNw?oc=5",
-      "description": "México exige investigación por fallecimiento de Ricardo Rojas-Morales; ICE suma 19 casos&nbsp;&nbsp;La JornadaMéxico expresa indignación por fallecimiento de connacional bajo custodia migratoria en Estados Unidos y solicita investigación exhaustiva&nbsp;&nbsp;",
+      "description": "México exige investigación por fallecimiento de Ricardo Rojas-Morales; ICE suma 19 casos&nbsp;&nbsp;La Jornada",
       "pubDate": "2026-12-22T00:01:00Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Jornada laboral de 40 horas: ¿cómo deben prepararse las empresas para el registro electrónico en 2027?",
-      "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/21/jornada-laboral-de-40-horas-como-deben-prepararse-las-empresas-para-el-registro-electronico-en-2027/",
-      "description": "",
-      "pubDate": "2026-12-21T23:47:52Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Y2OTHG6SNKXiWoCgYZ-CqV03UV8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4DLSKH362FEB5NL34Y4XNZ53LM.jpeg"
-    },
-    {
-      "title": "Venezuela extradita a México a Érika Herrera, la suegra de Carolina Flores acusada de su feminicidio - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUFHUGR5cWJ6em5BZXdNRHhzUzd5S01JaHdrclkwRnlFeW1zcG5kSXZqc2NRT2lmdE5UYnQtbUtIbGhEOE1VMFhsUGFPYjZab1BSeTJiRGtjcVlId1hkdVpmV1E4cEdrdlhJU3NFb0dZdXB4Sm1SZ0FqOGljTnFwbGRaZHlZZ0l5MkpMMVl2Z1pLMWJrdnBiVnhzWGw5SU1JMVRDNk1iaGxNZWJiQi0teGpsVWpVM05IbERUaldKNjdjTHlGMmdBNkdDalhnZWVma1ZTQlhrWk8?oc=5",
-      "description": "Venezuela extradita a México a Érika Herrera, la suegra de Carolina Flores acusada de su feminicidio&nbsp;&nbsp;EL PAÍSDetienen en México a suegra de ex reina de belleza&nbsp;&nbsp;ReformaExtraditan a México a Erika ‘N’, suegra y presunta feminicida de Carolin",
-      "pubDate": "2026-12-21T23:39:57Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Roberto Velasco destaca balance positivo de México en política exterior - Enfoque Noticias",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0ZBSDJIMFhtNVNkLXE0eVVVai1jYzJTVDNDbzlyd1B5ejBLcjd1VXc0bVRRWHdwWGFiN3EtOEsyUnBJSkc0UTZmNFZNWTdLb1J5YVZJWk5SYmd6LS1wcFl3Z08zM1d2VU1WVzNSQnh3eEJncm1MWDc5c1REWVMwZTl2eTZCaTlDSjJxdUVPQTg4eUFWX3dEUWZmdlNoMVZpamd0LV82elBydDh3a05kaQ?oc=5",
-      "description": "Roberto Velasco destaca balance positivo de México en política exterior&nbsp;&nbsp;Enfoque Noticias",
-      "pubDate": "2026-12-21T23:31:45Z",
       "source": "Google News",
       "category": "México",
       "thumbnail": null
     },
     {
-      "title": "Adelantan ‘regalo’ al peso: Se aprecia 1% ante el dólar y baja de las 20 unidades este lunes",
-      "link": "https://www.elfinanciero.com.mx/mercados/2026/12/21/peso-dolar-precio-hoy-21-de-diciembre-de-2026/",
-      "description": "Durante la semana pasada, el peso mexicano acumuló una depreciación de 27 centavos ante el dólar. Especialistas advierten que la postura 'dovish' del Banxico en contraste con la posición 'hawkish' de la Fed debilitarán al peso.",
-      "pubDate": "2026-12-21T23:28:33Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/h5g6CGAv4n5PgeighEzVAGp0Tfs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MTYOAH2LIVBN7NUWHPWQKDHLAE.png"
-    },
-    {
-      "title": "Balean a Gerardo Arredondo, aspirante del PAN a alcaldía de Salamanca; ya había sido secuestrado este año",
-      "link": "https://www.elfinanciero.com.mx/estados/2026/12/21/balean-a-gerardo-arredondo-aspirante-del-pan-a-alcaldia-de-salamanca-guanajuato/",
-      "description": "Gerardo Arredondo aspiraba a competir nuevamente por la alcaldía de Salamanca en las elecciones de 2027. Las autoridades no han informado sobre su estado de salud tras el ataque armado.",
-      "pubDate": "2026-12-21T23:27:56Z",
-      "source": "El Financiero",
-      "category": "Ciencia",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TX7gtDnfuP35P2jDVgr8Pa_fKeY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TM4N4J6XIRGDJJVBFFXFSZIGZI.png"
-    },
-    {
-      "title": "Asesinan al influencer ‘El Boss’: Fue encontrado sin vida en el estacionamiento de un centro comercial",
-      "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/asesinan-al-influencer-el-boss-fue-encontrado-sin-vida-en-el-estacionamiento-de-un-centro-comercial/",
-      "description": "'El Boss' mostraba videos donde se le ve con autos de lujo de diferentes marcas, principalmente Ferrari.",
-      "pubDate": "2026-12-21T23:23:42Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Hj2wqcwLc05kI9pLAujPWCBl5f8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ISCDWDSP3NEFTH2DAG3HATIBSM.jpg"
-    },
-    {
-      "title": "La lección de Güler a Endrick",
-      "link": "https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html",
-      "description": "La historia de Arda Güler y Endrick refleja dos maneras diferentes de afrontar la competencia en el Madrid",
-      "pubDate": "2026-12-21T23:23:12Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Claudia Sheinbaum rechaza cualquier intervención militar en Cuba ante amenazas estadounidenses - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb1FobEV4dDQ0cDFnczl1VVoyWkloeXlBNmtlc0hNdnlrMXRNekVCb3VMcHI3bjhEdmJpdTBhSEYyeTFvUDFoM3B4bFl0QThXeFFxWGlLczFiMzRCMXg0NkVHTnMwN2ppd3pfMm9CSnlRdmNsblpOWFBfUWpkRDB2UWN3MTFLWFFTX1praTlTZHJPSFZMWEpNQ1k3dnBDMzZGYzlLcdIBpAFBVV95cUxPbmV3czBiR0l1ekgxSXk1Um9SalZNOWxTcjAyYmE4Z0ZPcXNib1liLUs1ZEoyOTFGbEowZjNMSkg3NTNYM045Vm5oVmhWNlB6dnU3MWxZVTZQS3FuOHBzM09VdUs5d0diNmZKSnJRN2NMRTk3V0tXb0JpX1VtWHpaVFc2ZmZQN0FYaXlWaWNLQ3ZkWTZLNVgzYnJLcVI1d05qdEhwNw?oc=5",
-      "description": "Claudia Sheinbaum rechaza cualquier intervención militar en Cuba ante amenazas estadounidenses&nbsp;&nbsp;DW.comMéxico pide a EE UU no atacar Cuba: “Las intervenciones no llevan a nada bueno, nunca”&nbsp;&nbsp;EL PAÍSSheinbaum se pronuncia contra cualquier int",
-      "pubDate": "2026-12-21T22:55:04Z",
+      "title": "Venezuela extradita a México a Érika Herrera, la suegra de Carolina Flores acusada de su feminicidio - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUFHUGR5cWJ6em5BZXdNRHhzUzd5S01JaHdrclkwRnlFeW1zcG5kSXZqc2NRT2lmdE5UYnQtbUtIbGhEOE1VMFhsUGFPYjZab1BSeTJiRGtjcVlId1hkdVpmV1E4cEdrdlhJU3NFb0dZdXB4Sm1SZ0FqOGljTnFwbGRaZHlZZ0l5MkpMMVl2Z1pLMWJrdnBiVnhzWGw5SU1JMVRDNk1iaGxNZWJiQi0teGpsVWpVM05IbERUaldKNjdjTHlGMmdBNkdDalhnZWVma1ZTQlhrWk8?oc=5",
+      "description": "Venezuela extradita a México a Érika Herrera, la suegra de Carolina Flores acusada de su feminicidio&nbsp;&nbsp;EL PAÍSEl final de la huida de Érika Herrera, la mujer que disparó seis veces a su nuera Carolina Flores porque “la hizo enojar”&nbsp;&nbsp;EL PAÍSD",
+      "pubDate": "2026-12-21T23:39:57Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
-      "link": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
-      "description": "La decisiva misión de prueba del mayor cohete de la historia tiene como meta capturar también el vehículo este martes, tras 22 horas y media de vuelo",
-      "pubDate": "2026-12-21T22:46:23Z",
-      "source": "El País",
-      "category": "Tech",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/UN63ED3QPRAONMTXNFASVIL36Q.png?auth=b8f236efa1fe21e9a84e57facef386164f8850057a0f24f8a80ffc08587ac765"
-    },
-    {
-      "title": "Festival español del líder Oporto gracias a Samu y Sainz... y pese al 'hat-trick' de Óscar Aranda",
-      "link": "https://www.marca.com/futbol/liga-portuguesa/cronica/2026/12/21/festival-espanol-lider-oporto-gracias-samu-sainz-pese-hat-trick-oscar-aranda.html",
-      "description": "Doblete del delantero para ponerse tres puntos por encima del Benfica",
-      "pubDate": "2026-12-21T22:44:09Z",
-      "source": "MARCA",
-      "category": "Cultura",
-      "thumbnail": ""
-    },
-    {
-      "title": "La lesión de Prados enmudeció San Mamés",
-      "link": "https://www.marca.com/futbol/athletic/2026/12/21/lesion-prados-enmudecio-san-mames.html",
-      "description": "El centrocampista apunta a rotura del cruzado por segunda vez en su carrera profesional",
-      "pubDate": "2026-12-21T22:27:54Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
     },
     {
       "title": "Claude celebra la Navidad con una promoción que duplica su uso",
@@ -273,15 +642,6 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/Claude-Widget-iPhone.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "Athletic Club 2-1 Real Betis | Resumen LaLiga",
-      "link": "https://www.marca.com/futbol/primera-division/2026/12/21/athletic-club-2-1-real-betis-resumen-laliga-video.html",
-      "description": "",
-      "pubDate": "2026-12-21T22:24:11Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
       "title": "Violencia política sigue en niveles altos en México desde las elecciones de 2024, revela estudio - Proyecto Puente",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2pxTXlKRWdiZlNuRzdvN1B5azFPTk9ZNFBZNGQ5YVlNQ2pXNzEtUU9HczVLcE5jZkxYOUJ1NHJYOXRCOGtBa29iRGFvMFJRNDRMRDd3RTdnTXFXR0dNV2NralRTR29jcTBlVnFRVVJrc0R5VmI0OVhSZG5YWThZdmNtNFhjZWIzYW1WX1B4WE9pYW9FY1Z6bDJ5RTUycXNsWjFJaGFvQkpiMERQYzNRWFRMNnYwSVhGWnhibU44VkM3bTEwM2YyWEVLNWc0LVloTHE0?oc=5",
       "description": "Violencia política sigue en niveles altos en México desde las elecciones de 2024, revela estudio&nbsp;&nbsp;Proyecto Puente",
@@ -289,42 +649,6 @@
       "source": "Google News",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "El Athletic levanta un imposible",
-      "link": "https://www.marca.com/futbol/primera-division/cronica/2026/12/21/heroicidad-athletic-magia.html",
-      "description": "Iñaki Williams fue expulsado en el primer tiempo y el equipo acabó jugando con 9 futbolistas",
-      "pubDate": "2026-12-21T22:09:44Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
-      "link": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-      "description": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude, el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversaci",
-      "pubDate": "2026-12-21T22:01:11Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg"
-    },
-    {
-      "title": "¡Cómo juega el equipo de Messi! El último gol del año en Segunda es una obra de arte",
-      "link": "https://www.marca.com/futbol/segunda-division/2026/12/21/juega-equipo-messi-ultimo-gol-ano-segunda-obra-art-video.html",
-      "description": "",
-      "pubDate": "2026-12-21T22:00:58Z",
-      "source": "MARCA",
-      "category": "Cultura",
-      "thumbnail": ""
-    },
-    {
-      "title": "Un Emery invencible anula el ascenso de Xabi y su Chelsea",
-      "link": "https://www.marca.com/futbol/premier-league/cronica/2026/12/21/emery-invencible-anula-ascenso-xabi-alonso-chelsea.html",
-      "description": "El Aston Villa gana en Stamford Bridge y alarga hasta 12 su racha de jornadas sin perder",
-      "pubDate": "2026-12-21T22:00:01Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
     },
     {
       "title": "Elecciones 2027: coaliciones, disputas en Morena y candidaturas rumbo a la boleta - Expansión Política",
@@ -336,37 +660,10 @@
       "thumbnail": null
     },
     {
-      "title": "Celta Fortuna 1-3 Eldense | Resumen LaLiga Hypermotion",
-      "link": "https://www.marca.com/futbol/segunda-division/2026/12/21/celta-fortuna-1-3-eldense-resumen-laliga-hypermotion-video.html",
-      "description": "",
-      "pubDate": "2026-12-21T21:49:03Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
       "title": "Papa León XIV visitará México, confirma el canciller Roberto Velasco - UnoTV",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGZyWjRXUkZYc2VEaFRVZjhMU1pXNW41VWRjRkhKWnN3UnpEekttUktWQlBHMGQtSXNmZGJFemFwb3R4Y252UEM3OEdWNHZGTEphVjZtbktSXzNhOWlKQkhmTHlBVEx6OUlqTXU3QWtjSmw3Y1FsOFgwQWRPMzdydlU3S2I2a2FSMDdibVVWN0lEdzAtSU9LVHdBWHIxX2hC?oc=5",
-      "description": "Papa León XIV visitará México, confirma el canciller Roberto Velasco&nbsp;&nbsp;UnoTVSheinbaum asegura que el papa León XIV busca \"la mejor fecha\" para visitar México&nbsp;&nbsp;YahooSheinbaum destaca \"visión humanista\" del papa León XIV sobre regulación de la",
+      "description": "Papa León XIV visitará México, confirma el canciller Roberto Velasco&nbsp;&nbsp;UnoTVLeón XIV busca 'la mejor fecha' para viajar a México: Sheinbaum&nbsp;&nbsp;Aristegui NoticiasSheinbaum destaca \"visión humanista\" del papa León XIV sobre regulación de la IA&n",
       "pubDate": "2026-12-21T21:28:24Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Remontada y partidazo del Eldense en Balaídos: el Celta Fortuna no levanta cabeza",
-      "link": "https://www.marca.com/futbol/segunda-division/cronica/2026/12/21/remontada-partidazo-eldense-balaidos-celta-fortuna-levanta-cabeza.html",
-      "description": "Doblete y asistencia de Roberto López, victoria redondeada con un jugadón coral en el 1-3 y el filial ya encadena diez jornadas sin ganar",
-      "pubDate": "2026-12-21T21:25:46Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Balean a Gerardo Arredondo, aspirante del PAN a alcaldía de Salamanca; ya había sido secuestrado este año - El Financiero",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObkhWZTF2SFFibGppaU1sX3RFREtXZHhiSG81MEJLMS02cEc0REdxNTFvYjNrZ085Zl9uTXZQVWROeGdlRmhWcFM2TzFwWGp6UjVKcWNrbTN0MGEwTUw0UDFNT2tiVmUydGl0U2dvRFNGc2JKOHpMWURMT3pkY2o2MXBaaXN1bDlSenI4bFZycU5NeGNqMHg4UTJxWjZVRTV5QkpaVVJGdXFNSWpMZldBcW1xNjlEaXZIbmszUnNoNFpuVnAyaU9aODE1Zw?oc=5",
-      "description": "Balean a Gerardo Arredondo, aspirante del PAN a alcaldía de Salamanca; ya había sido secuestrado este año&nbsp;&nbsp;El FinancieroDetienen a probable responsable de ataque contra Gerardo Arredondo&nbsp;&nbsp;YahooAtacan a balazos a Gerardo Arredondo, aspirante",
-      "pubDate": "2026-12-21T21:22:16Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
@@ -381,40 +678,22 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/Galaxy-S27-Ultra.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
-      "link": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
-      "description": "La guyanesa, que trabaja en Naciones Unidas desde hace 37 años, llega a la cumbre del organismo sin perfil político y con el visto bueno de Trump",
-      "pubDate": "2026-12-21T21:12:56Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/N6FI37XGUNHVFCLXJESVQKGNZQ.JPG?auth=270a2038cf901a08b049ef5b673329b9c42dcee505d27e0f806d06b6acb4fdf8"
+      "title": "¿Cuánto cuesta el jitomate Saladet en México HOY? Profeco anuncia disminución de precio en diciembre 2026 - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUFKUmJDeDFwN2xna2pVODEyREhCOURzOERPVzMtRmlLdHAySHdhbUxhTHhiNDNNMWNvblJGeDJyVzZVaDVlVTA5aVZ6QUFIR2xReXktb0VkNm1pSG9ZU2xXSnZWVDllRUt5N1h0OHZyUDN4anQzb2sxWmhTX1R6Yk5vdndVTklYQThGWG8xV3A1RnByczdueXhaUGlsYTNZakxKTkRDZzlCN1Y2YzRGdGlndjNCUGFsczNIeEU2SXUtMzQ1NFM4RXlvQkxwYnhUZjZEd1hnZmU?oc=5",
+      "description": "¿Cuánto cuesta el jitomate Saladet en México HOY? Profeco anuncia disminución de precio en diciembre 2026&nbsp;&nbsp;La JornadaBaja precio del jitomate tras alzas registradas en diciembre: Profeco&nbsp;&nbsp;El Sol de MéxicoPara que la cena navideña no te deje",
+      "pubDate": "2026-12-21T21:12:00Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
     },
     {
-      "title": "El colgante antirradiación de Llorente para evitar las ondas del wifi de su casa",
-      "link": "https://www.marca.com/futbol/2026/12/21/colgante-antirradiacion-llorente-evitar-ondas-wifi-casa-video.html",
-      "description": "",
-      "pubDate": "2026-12-21T21:06:32Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Helguera: \"En muchas cosas era mejor que Zidane\"",
-      "link": "https://www.marca.com/futbol/real-madrid/2026/12/21/helguera-muchas-cosas-mejor-zidan-video.html",
-      "description": "",
-      "pubDate": "2026-12-21T21:01:25Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
-      "link": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
-      "description": "El Consejo de Seguridad propone una solución ‘in extremis’ a solo 10 días de que venza el mandato de Guterres. La Asamblea General tendrá ahora que votar la iniciativa",
-      "pubDate": "2026-12-21T20:45:28Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/3O6BQRBLERELDBVBIGZTXJO62A.jpg?auth=21de74b952b0462937af3cdbd4c93b61226d295b8211e20e0da9613b488446e7"
+      "title": "Revoca EU visas a nueve personas de cuatro países por presuntos vínculos con China - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGZMMGsyZUdtMVhXTWRtOW1XVGtvMXllQlpKanpPN3VIWm1hUUtlQnJ1OFlkb2d4dXZQelloNlFEbm43eUpRZXZKQTdyRUhqZ19OeEctbHNSYjB5eUZRZG9HZFdBVW5tQ0lPQXgyMUN1MkRvTXd2Q3kwXzhNR0htZ2E1dDYwM2xaeEFsNmRWY0R2Y3ZMYVE0LTVKeUt2UVd3SEVOb2NFeUxRQUVCUmlBWUxEeG83bTRvUWpieVFjSGctRk1vZVQtMDZJSEd0Tkk?oc=5",
+      "description": "Revoca EU visas a nueve personas de cuatro países por presuntos vínculos con China&nbsp;&nbsp;La JornadaEU anuncia sanciones a países en Centroamérica y Caribe por beneficiar a China&nbsp;&nbsp;MilenioEE.UU. revoca las visas de nueve personas del hemisferio ac",
+      "pubDate": "2026-12-21T21:10:00Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
     },
     {
       "title": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
@@ -426,13 +705,13 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg"
     },
     {
-      "title": "Kyle Shanahan lo vuelve a hacer: San Francisco, el gran favorito en la NFL",
-      "link": "https://www.marca.com/nfl/2026/12/21/kyle-shanahan-vuelve-san-francisco-gran-favorito-nfl.html",
-      "description": "El entrenador, que cumple su décima temporada al frente de los Niners, apura sus opciones para romper una sequía que dura tres décadas",
-      "pubDate": "2026-12-21T20:19:46Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
+      "title": "Roberto Velasco destaca balance positivo de México en política exterior - Enfoque Noticias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0ZBSDJIMFhtNVNkLXE0eVVVai1jYzJTVDNDbzlyd1B5ejBLcjd1VXc0bVRRWHdwWGFiN3EtOEsyUnBJSkc0UTZmNFZNWTdLb1J5YVZJWk5SYmd6LS1wcFl3Z08zM1d2VU1WVzNSQnh3eEJncm1MWDc5c1REWVMwZTl2eTZCaTlDSjJxdUVPQTg4eUFWX3dEUWZmdlNoMVZpamd0LV82elBydDh3a05kaQ?oc=5",
+      "description": "Roberto Velasco destaca balance positivo de México en política exterior&nbsp;&nbsp;Enfoque Noticias",
+      "pubDate": "2026-12-21T20:19:00Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
     },
     {
       "title": "GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
@@ -444,38 +723,11 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2023/12/gta-6-2-scaled.jpg?fit=1024%2C698&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España",
-      "link": "https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana",
-      "description": "Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider, consumía la variedad Melozio a diario desde 2022 notó un día que algo",
-      "pubDate": "2026-12-21T20:01:11Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/7fe551/cafe-nespresso-23/1024_2000.jpeg"
-    },
-    {
       "title": "Avanzar en comercio, seguridad y migración con EU, principal reto de México en 2027: Roberto Velasco - La Jornada",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ1Z6VTRLZHBhbDNlQ3R6T3I1REh5NlhaTlEzU0VDTXI1c0pjM0dWVkJQOGZVLVctanpzRWdsQTVTNnVBc2JpWGszcUQ2Q1NzNVZZQWZtVUtEbFVST04zUHJuWXAzeHQwT1pBWVo5YmVLcnFuM01NVWh1Nnh3V2kwR2V0QThGZEluLXBVMHVtd3NtYzdSelVHQ3NjVUtnMU16U3gwZUVPYjFxMGdQbkJUdm5KQWtJN21iZm91MmZxZGlWbGFubG96V3NObGl6bXFWZjB2WHVOcjFJZm1uUnA3bHV3dU1pUlE?oc=5",
       "description": "Avanzar en comercio, seguridad y migración con EU, principal reto de México en 2027: Roberto Velasco&nbsp;&nbsp;La Jornada",
       "pubDate": "2026-12-21T19:49:00Z",
       "source": "Google News",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Una niña de 13 años desafía al régimen de Irán al entrar sin velo a un campo de fútbol",
-      "link": "https://elpais.com/internacional/2026-12-21/una-nina-de-13-anos-desafia-al-regimen-de-iran-al-entrar-sin-velo-a-un-campo-de-futbol.html",
-      "description": "La joven fue interceptada por agentes de seguridad tras abrazar a un jugador durante un partido de la liga iraní",
-      "pubDate": "2026-12-21T19:37:42Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/S2IESUNB2JE3PAILC7EBRTMGVY.jpg?auth=ae57fcea007ab8d9d2a32ddec3f8338d3413518c8c89cabc2534324966842d32"
-    },
-    {
-      "title": "Los estados más afectados por las alertas de nieve en EEUU - Univision",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOHhvcTMxWks4elFFanFpTGtYUDIzaGliNUQtbUJzWEJ1aHN0SF9pQnNpeENGQlFHRWJHNTlXUERQNEUtYUFfLWpLUUJ5VkhFTVg2RGcycVFuWGZTUGJaS1J1ZlVkbDkwQU5EeXBGZHMxV1FXbFB1SGFLQm5Cdmt2RmUxVjVwYTRuenhvd0VqT1ZLLUR3c1BxMUYtRTBxczZrYmtVX3JUUFpHaXJCTHNHWC1RTEVHN1l1RDhURlhGZlpiMmtSeC1hS3M5Zjd1dw?oc=5",
-      "description": "Los estados más afectados por las alertas de nieve en EEUU&nbsp;&nbsp;UnivisionTormentas en el área triestatal amenazan viajes de Navidad con lluvias y fuertes vientos&nbsp;&nbsp;UnivisionUna tormenta durante la semana de Navidad amenaza a millones de viajeros",
-      "pubDate": "2026-12-21T19:27:23Z",
-      "source": "Google News MX",
       "category": "México",
       "thumbnail": null
     },
@@ -498,33 +750,6 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-1.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-      "description": "Rebeca Torró será la portavoz adjunta en el Parlamento y la exministra Raquel Sánchez en la Cámara alta. Armengol dará la réplica a Feijóo en el debate de investidura",
-      "pubDate": "2026-12-21T19:06:08Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/MWGH54E6SJCULKQDQAQAJ4UDZU.jpg?auth=46d46caa3cb4473ecbbd2c1965a2a02ddadf9e98bdb140e51b4fc16e767ffd4b"
-    },
-    {
-      "title": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-      "link": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-      "description": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha hecho los ataques informáticos más baratos, más rápidos y mucho ",
-      "pubDate": "2026-12-21T19:01:14Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/030e55/satya/1024_2000.png"
-    },
-    {
-      "title": "9 nuevas fotos de Andrea Chávez donde reclama el título de la política más bonita de México - Debate",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObnBtWWp3SnplS19wNUYzS3Zuai1JZkJuX1BWOGtJSHBLbUNfeVRzT284MGNLMGs2NzFKX0VyOXl5Z09fUU1kbU1pa2d0bjRJSV8waE1DdUQxcTBILXJ4SUpVZmxlQ0ZmV2dpLVhOeDR3OHk4NHZzeDNxUE5GMGNsaUQ2ckdaS0s2NWtYVmxhRmFHcUtzMW1RMld2WGlNTjBnZGVQa255clZIRC1yWTlJT2JJaTk2ZkhCLUtaRHBTei10M2FDNG95VlJlT1Y5NTR4eHc?oc=5",
-      "description": "9 nuevas fotos de Andrea Chávez donde reclama el título de la política más bonita de México&nbsp;&nbsp;Debate",
-      "pubDate": "2026-12-21T18:50:17Z",
-      "source": "Google News",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
       "title": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
       "link": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
       "description": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la construcción, enfrentan dificultades.",
@@ -534,13 +759,13 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1861/live/b68c0bd0-fd6d-11f1-b462-6bbda1ac84cb.png"
     },
     {
-      "title": "Dos osos polares, abatidos nada más llegar a Islandia porque serían una amenaza para la población local",
-      "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-21/dos-osos-polares-abatidos-al-llegar-a-islandia-porque-serian-una-amenaza-para-la-poblacion-local.html",
-      "description": "La llegada a la isla de estos animales a bordo de placas de hielo que flotan en el mar es un evento poco frecuente, pero bien documentado en el pasado",
-      "pubDate": "2026-12-21T18:15:09Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/LDPMUMTM2VH33IYLXYSGLY76UQ.jpg?auth=f004fe44b34fc69063a91efa5d0da686c29369e83dc722bef43a66c5282a262c"
+      "title": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVEtFYXJ1eFdubWJiVTdqMENFSWdlRDJuekpiVUNMbXF6NGVabktjV3YwLXZJcFhLOUJQWGhBYy1FT2kyeUpwV19fWmxHM1gzQlU3VHQ4cHNBMjN60gFiQVVfeXFMTkgzcEpvQzZjdXAtYmpXSGFzdFZYLXZpLVVHdnJhYXp3UWhLSEJieTJHWEFPdjVoNDVnX253V3RzaktsQXM5SkdnZjNjV3NPRHh0TTZCWmM5LV9kcnRsT2Q3YWc?oc=5",
+      "description": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido&nbsp;&nbsp;BBCDe Dominique Pelicot a Philip Young: ¿qué lleva a un hombre a drogar, violar y ofrecer a otros a sus parejas?&nbsp;",
+      "pubDate": "2026-12-21T18:16:26Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
     },
     {
       "title": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
@@ -561,13 +786,13 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69b1/live/3b6394c0-fd57-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "De convertirte en un gran propietario a dar para 50 m2 en Madrid: cómo el Gordo de la Lotería se ha ido devaluando poco a poco",
-      "link": "https://www.xataka.com/magnet/convertirte-gran-propietario-a-dar-para-50-m2-madrid-como-gordo-loteria-se-ha-ido-devaluando-poco-a-poco",
-      "description": "El 22.12.2025 es una fecha que Inma Gutiérrez no olvidará jamás. Ese día los niños de San Ildefonso cantaron su número, el 79.432, otra cifra grabada a fuego en su memoria. La mujer había comprado una participación poco antes y al verla premiada con el Gordo e",
-      "pubDate": "2026-12-21T18:01:11Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/20cbe3/madrid_-_dona_manolita_-_141203_121852/1024_2000.jpeg"
+      "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pMmRlNVRBZmlLZXpaOVRRUHZsT0RNczJaZHhhS2c4OWlZY0FiSkEwRXFuelNUTVJjUERoRTEtQUFNZUxvUGtZSnJFNWhXMS1pdW5Wb0F3TmV3ZWlh0gFiQVVfeXFMTUZNb21acmd2Q3h6endVUGpqU0RKZUhhSnNTYkFfLUk4TjBBTE1oZ2ViVGc0dGVlaUlYWFRKN2ZSSldDZ2FWQ1Z2U3BxQnA3OHdOV0x0cXM0T0R2Z0Q4OWo4Vnc?oc=5",
+      "description": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro&nbsp;&nbsp;BBCEl líder de Groenlandia revela que trazó un plan de contingencia por si Trump le capturaba al estilo de Maduro para tomar la isla&nbsp;&",
+      "pubDate": "2026-12-21T17:56:26Z",
+      "source": "Google News MX",
+      "category": "Política",
+      "thumbnail": null
     },
     {
       "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
@@ -588,42 +813,6 @@
       "thumbnail": null
     },
     {
-      "title": "Rowenta Steam Pro: las preguntas que nos habéis enviado (y sus respuestas) sobre cómo usarla para planchar el doble de rápido sin estropear ropa",
-      "link": "https://www.xataka.com/seleccion/rowenta-steam-pro-preguntas-que-nos-habeis-enviado-sus-respuestas-como-usarla-para-planchar-doble-rapido-estropear-ropa",
-      "description": "Si tienes una camisa de lino sabes que con solo mirarla ya se te va a arrugar. Por eso, vamos a enseñarte a plancharla con resultados de tintorería usando una Rowenta Steam Pro, mientras respondemos a las preguntas que nos habéis ido enviando sobre ella a&nbsp",
-      "pubDate": "2026-12-21T17:37:43Z",
-      "source": "Xataka",
-      "category": "Cultura",
-      "thumbnail": "https://i.blogs.es/6429d5/captura-de-pantalla-2026-12-21-a-las-13.07.46/1024_2000.png"
-    },
-    {
-      "title": "‘Vengadores: Doomsday’ es un desastre por el motivo más previsible",
-      "link": "https://www.xataka.com/opinion/vengadores-doomsday-desastre-motivo-previsible",
-      "description": "Ya nadie niega que Marvel se está enfrentando a una crisis de imagen colosal por culpa de 'Doomsday'. En el momento de teclear estas líneas, sabemos que en China (histórico feudo de taquilla para Marvel y donde la película se estrenó unos días antes) ha habido",
-      "pubDate": "2026-12-21T17:31:13Z",
-      "source": "Xataka",
-      "category": "Entretenimiento",
-      "thumbnail": "https://i.blogs.es/71051a/xataka-opinion-doomsday-comic-espejo/1024_2000.jpeg"
-    },
-    {
-      "title": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
-      "link": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-      "description": "La Dirección General de Tráfico (DGT)&nbsp;ha informado&nbsp;desde su perfil en X de un incidente de ciberseguridad que hará que determinados&nbsp;servicios del organismo funcionen con limitaciones&nbsp;durante los próximos días. El comunicado no explica qué t",
-      "pubDate": "2026-12-21T17:16:00Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/1f3df4/ciberataque-dgt/1024_2000.jpeg"
-    },
-    {
-      "title": "Los expertos coinciden: “Amortizar anticipadamente una hipoteca reduce el capital pendiente y, con ello, los intereses que pagarás en el futuro”",
-      "link": "https://www.xataka.com/magnet/expertos-coinciden-amortizar-anticipadamente-hipoteca-reduce-capital-pendiente-ello-intereses-que-pagaras-futuro",
-      "description": "Cuando mañana los niños de San Ildefonso empiecen a cantar los números de la Lotería de Navidad, gran parte de los españoles que sigan el sorteo tendrán una palabra en mente. Y no son vacaciones, viajes exclusivos, coches de alta gama o chalés de lujo. Probabl",
-      "pubDate": "2026-12-21T17:01:16Z",
-      "source": "Xataka",
-      "category": "Cultura",
-      "thumbnail": "https://i.blogs.es/3adcfe/jakub-zerdzicki-ltscx4mbkpu-unsplash/1024_2000.jpeg"
-    },
-    {
       "title": "‘Puedes verlo todo’ (★★★★½), la rareza imposible que va directa al Oscar",
       "link": "https://hipertextual.com/cine-television/puedes-verlo-todo-critica/",
       "description": "Aunque a Estados Unidos llegó ya hace semanas, por fin se estrena en cines en España el esperado documental Puedes verlo todo. Tras el lanzamiento viral de su primer tráiler hace meses, el título generó una enorme expectativa en todo el planeta. El cómico y ci",
@@ -642,112 +831,22 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
     },
     {
-      "title": "¿Quién es Manelick de la Parra Vargas y quiénes son sus hijos? PERFIL del escritor mexicano acusado de pederas - MILENIO",
+      "title": "¿Quién es Manelick de la Parra Vargas y quiénes son sus hijos? PERFIL del escritor mexicano acusado de pederas - Milenio",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0h4ajdLYW5POEczTmZIeFBVN29SZjUwMEVWTm9SYmEwYk9CeVYzRWZfUWI4UnFXVjJUMWxNd1hmR2wxT1YwODdMTXRpZHVyR0dXM29KOWR1bUtZSVp1dkpWWXJiLTItdzUtSXZJbjk1TlppYUVxNmFJMnVaUWQtQmdrR0REUV90TXBxWjlFSFJpME9TbFppVmQ3bWhXRnAyREQ0QmlKaHTSAagBQVVfeXFMT2RpMDU3OHVHUTN6Yk1sdlBJVDBRZkxVcVBVak5YMGVFdm1yU1Y0N2JVbUVuQVFZQ1NtWEYxVkpRa1JvZFYwdHVzeEI0blRQREFrWG9Ed05ES2xMWHVfRkpHY1c5aDM1eUt1bFJCazZCZjN0bV9UUThkN25ja01uT1A0eWRxcVNtdEgyX3YwWkYtZTY1Z0RQTnllWDA2YTNzemhpMmlfc2ht?oc=5",
-      "description": "¿Quién es Manelick de la Parra Vargas y quiénes son sus hijos? PERFIL del escritor mexicano acusado de pederas&nbsp;&nbsp;MILENIO",
+      "description": "¿Quién es Manelick de la Parra Vargas y quiénes son sus hijos? PERFIL del escritor mexicano acusado de pederas&nbsp;&nbsp;Milenio",
       "pubDate": "2026-12-21T16:42:00Z",
       "source": "Google News",
       "category": "Entretenimiento",
       "thumbnail": null
     },
     {
-      "title": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
-      "link": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
-      "description": "Renfe, Aena, Redsys,&nbsp;la Agencia Tributaria, LaLiga, SEUR, Booking&nbsp;y muchas otras&nbsp;han comunicado en las últimas semanas que alguien ha entrado en sus sistemas y ha podido robar datos de sus clientes. Hace un año una noticia así era un suceso aisl",
-      "pubDate": "2026-12-21T16:33:28Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/af8278/ciberseguridad/1024_2000.jpeg"
-    },
-    {
-      "title": "Indulto en el tiempo de descuento",
-      "link": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
-      "description": "El perdón al exfiscal general tiene efectos más simbólicos que prácticos, y no debe convertirse en nuevo pretexto de pelea partidista",
-      "pubDate": "2026-12-21T16:33:25Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/X2QGRYDRPJFHXKVLY4QAPZPG24.jpg?auth=1d0bec21b0a2df13fd8d323685ea584dddd122e325e83273e819b22208f2d914"
-    },
-    {
-      "title": "Estos nuevos auriculares de Timekettle traducen más de 50 idiomas en tiempo real y hasta tus llamadas de WhatsApp",
-      "link": "https://www.xataka.com/auriculares/estos-nuevos-auriculares-timekettle-traducen-50-idiomas-tiempo-real-tus-llamadas-whatsapp",
-      "description": "Los auriculares traductores han pasado de ser una curiosidad de ciencia ficción a una herramienta muy real tanto para viajeros frecuentes como para profesionales que trabajan con equipos internacionales. El último gran lanzamiento en esta categoría son los Tim",
-      "pubDate": "2026-12-21T16:31:16Z",
-      "source": "Xataka",
-      "category": "Ciencia",
-      "thumbnail": "https://i.blogs.es/200245/auriculares-timekettle/1024_2000.jpeg"
-    },
-    {
-      "title": "Sheinbaum buscará en 2027 aprobación de Ley de Seguridad Interior para regresar a cuarteles a la Marina y el Ejército - La Jornada",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSHVlcnlaQWFjRzFNTEg3bGd3eldzcTlOU3FmWkF6aEc0NVZhbS1NM2pacjBTZGxLQ1hCbEM2d3NJOWpBTVlRT2M3RmcxM2o0Ym5iTDBZMkZybnk0VHZlXzBDcjZyMEs2dVlFSEpneFVFQWxSeXNUc0tkbldsRmRDdUVVM0FOZzBBWkpmMlRxVC1XRURybElWQ0dQVTNtWUtxeEZ3R296enE1UzBjaXJjWDQwUVpzRUp6Uk0tRFhvcUpzeW5VOWl5ZVQ1eXJuQ2FOWnZZR3BpX21jdllwTFR3dTA1X3YxOFAwd0lRVHp4dzJ6bmIyQ1ZqNHU2U3ZWMVEzTmc?oc=5",
-      "description": "Sheinbaum buscará en 2027 aprobación de Ley de Seguridad Interior para regresar a cuarteles a la Marina y el Ejército&nbsp;&nbsp;La JornadaDejará Gobierno Ejército donde sea necesario&nbsp;&nbsp;Reforma¿Todos en la lucha antinarco?&nbsp;&nbsp;El Economista¿Reg",
-      "pubDate": "2026-12-21T16:29:00Z",
+      "title": "Sheinbaum señala que exgobernador de Nayarit, Roberto Sandoval, debería recibir un castigo mayor por apropiación de tierras - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRThBZVNiY2pMcTcxVVZaNFkyTzM4bDhmUHpWc3NPSEJLVlBhY0w5UWRmcldmMmQ4MWZCczg1NGk4LU15Q1dORkg1bDY5eFJhUHM2dVJtNnV2a0JQb21xTVhhYXI5NXhvdWhUaTlDRW1iWUhCeDl3dm8tNW0wU2g5MXpwdlNVRk1wbVd1cEhoNHlSMDFSOEdTWXJmSmh2QXZSSTNkM3NaQVFQUlVwVEJ6bXZFNm9EbnJPM0N6emlXM3BMbGd4UEtUcklhWGltb0x2NXk2T29QTDZYZDFjVFZVb3d1RjJ0clJ6VDY5MS1NOC1mVEJTb0tVWWgxS1g4WUV2bHVFVVF1Vk4?oc=5",
+      "description": "Sheinbaum señala que exgobernador de Nayarit, Roberto Sandoval, debería recibir un castigo mayor por apropiación de tierras&nbsp;&nbsp;La JornadaLa extinción de dominio en México&nbsp;&nbsp;MilenioAlistan iniciativa contra la apropiación ilegal de tierras&nbsp",
+      "pubDate": "2026-12-21T15:42:00Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
-      "link": "https://www.bbc.com/mundo/articles/c3y00r85n49lo?at_medium=RSS&at_campaign=rss",
-      "description": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores.",
-      "pubDate": "2026-12-21T16:12:56Z",
-      "source": "BBC Mundo",
-      "category": "Mundo",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcd3/live/a7e71e20-fc79-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Movistar Plus avanza lo que llegará en 2027: ya hay más de 80 estrenos confirmados",
-      "link": "https://www.xataka.com/telecomunicaciones/movistar-plus-avanza-que-llegara-2027-hay-80-estrenos-confirmados",
-      "description": "Con el año 2026 dando sus últimos coletazos, Movistar Plus no ha querido desaprovechar la ocasión de anunciar algunas producciones Originales, series, películas, programas y documentales que llegarán en los próximos meses. En total, ya hay 81 estrenos confirma",
-      "pubDate": "2026-12-21T16:01:12Z",
-      "source": "Xataka",
-      "category": "Entretenimiento",
-      "thumbnail": "https://i.blogs.es/02eecc/movistar-plus-estrenos-2027/1024_2000.jpeg"
-    },
-    {
-      "title": "Partidos pueden filtrar narcocandidatos, dice CSP - Reforma",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjNzbEZlaTFoczhPcGhtMGFfNHBCUE4yTURRUlhZQV9jSVp3TzQxVElLdERaaWRHMTJDSGFxVl9fZEtBM0pvb2R0UWtTbzNqZ0JxZG9nWnlSd1AzRVloczhKRTE5RFNJT2xoa2FQV3VENDJvYkphWnhaQm1MazB4aFFVSnIyd3hYTmc?oc=5",
-      "description": "Partidos pueden filtrar narcocandidatos, dice CSP&nbsp;&nbsp;ReformaYa hay mecanismos para prevenir que partidos postulen candidatos con vínculos criminales: Sheinbaum&nbsp;&nbsp;La JornadaElecciones 2027: recuerda Sheinbaum reforma para investigar a candidato",
-      "pubDate": "2026-12-21T15:53:44Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-      "link": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
-      "description": "El Ejecutivo en funciones ha anunciado que también concederá la medida de gracia al maquinista del tren Alvia accidentado en 2013 y a un ciudadano con una pena de ocho meses de prisión por un delito de resistencia a la autoridad",
-      "pubDate": "2026-12-21T15:42:14Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/X6QIJ5ODE5DF5CTLO2VE4UTWZU.jpg?auth=ee0502d214d2e138cc8112028c184f09702b0ab00624865bcb48fe670ac68e4c"
-    },
-    {
-      "title": "Francia cobrará 1,07 euros por pasajero en el aeropuerto de París-Charles de Gaulle para pagar su nuevo tren exprés",
-      "link": "https://www.xataka.com/movilidad/francia-cobrara-1-07-euros-pasajero-aeropuerto-paris-charles-gaulle-para-pagar-su-nuevo-tren-expres",
-      "description": "Volar desde o hacia el aeropuerto París-Charles de Gaulle costará un poco más a partir del 1 de abril de 2027. Francia cobrará 1,07 euros por cada pasajero que embarque o desembarque allí para costear el CDG Express, el tren directo que unirá el aeropuerto con",
-      "pubDate": "2026-12-21T15:31:13Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/431a8b/large_cdg_terminal2_e_hall_k_plan_351d0f4634/1024_2000.jpeg"
-    },
-    {
-      "title": "Matan a dos osos polares en Islandia que llegaron en una placa de hielo: ‘Era un gran riesgo’ - El Financiero",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTHltMm1oTXc1YWhvUjhldnBUOERYQkNUSTRGOHBzRFVPNHhXUFBCaE5VanplYXZFdDhEZmVwdXNOUXRtQ3UzNEFIX1p1aHU3MXZiOUlIT2l3WTNHcHp2X3dUSWtPR2FiX3lEal9wRmJfRHFORGFSRXpnOGowSmUtQy00cE1JY0lXczZobFczRE80dzhWZnNhTlhPajdLZVdTcFVqeXBvOVo3bWVLcXFpYllMUnM5T1ZiYl9KeFJTZkdva3NqRjlDMFFZbXZCQnAySWxTOW02MA?oc=5",
-      "description": "Matan a dos osos polares en Islandia que llegaron en una placa de hielo: ‘Era un gran riesgo’&nbsp;&nbsp;El FinancieroDos osos polares, abatidos nada más llegar a Islandia porque serían una amenaza para la población local&nbsp;&nbsp;EL PAÍSIslandia abate dos o",
-      "pubDate": "2026-12-21T15:19:37Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-      "link": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-      "description": "Los populares y la extrema derecha alejan la posibilidad de llegar al día 23, en el que se constituyen las Cortes, con un acuerdo programático",
-      "pubDate": "2026-12-21T15:13:55Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/QMCOZ4QADVCMRFNE3CUSMMTIPY.jpg?auth=49a6b5ecee7d1d9adf913ce9d4edbc65f8b070a20251ad57939f45acb37df190"
     },
     {
       "title": "El jefe de Marvel promete cambios drásticos tras ‘Avengers: Secret Wars’",
@@ -759,39 +858,21 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Secret-Wars-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "Pensamiento Crítico. México: Zapatistas y madres buscadoras: hacia una nueva cultura política - Resumen Latinoamericano -",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTFNBeE8tYUpiTzZvN19vbno3Q09YQW1Bd2RvM2NjdzBWRjB2LV80bEtKdnRxSUdBeFRqVjRRTEp3TjVwQ3pPWUpFQVVkTmJJRlNUQjRWd3VxSFRHVkQzUkZXR2lvMTVuNHZrZC1XUEF4MDRaOHZfS1J6UkhKLU1HbUV0ZC13TUthNE8yOTVVNFJRa05lS1hWdjdxekZTRGFJQ0dVN1p6Nk14clYtUnNlV0tfcTFFSFJTcnRXbjdCZGoyQUVNNjV4T2REZWVnbmozdlFqT2NIbkJ6UQ?oc=5",
-      "description": "Pensamiento Crítico. México: Zapatistas y madres buscadoras: hacia una nueva cultura política&nbsp;&nbsp;Resumen Latinoamericano -",
-      "pubDate": "2026-12-21T14:57:36Z",
-      "source": "Google News",
+      "title": "FGR va por otros 729 mdp ligados al ‘Mencho’; busca incautar 2 mil 324 millones al CJNG - vanguardia.com.mx",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVERpM2ZiWkZBWXBtQ1h1akNscDI5bXI2NDg4bnpLUmVvNGhoMnVSVFpSVW5vbUdpU3VPQ2RsT2FoWFVudjFiUXAxeXZYS2NpMGNiVUpTZU16WmFyNGZ4R19RM1l6RldXSXJDOEJlNldnOVd2WFdFb1hBM2wtZmQxcWNGZlhhamFUdkhaQ1BiQXEwVzFDY2JTVWNQbm4xRGZ0SWUzSTRyaGFqVXVIQVpWU2w4ZXJneHR6MENQNXpObGhITTNaNF9RMnlNYnJvVWpTb1pV?oc=5",
+      "description": "FGR va por otros 729 mdp ligados al ‘Mencho’; busca incautar 2 mil 324 millones al CJNG&nbsp;&nbsp;vanguardia.com.mxDisputa la FGR otros 729 mdp del 'Mencho'&nbsp;&nbsp;ReformaFGR quiere decomisar más de 2 mil mdp de la fortuna del ‘Mencho’ y el CJNG: ¿De dónd",
+      "pubDate": "2026-12-21T14:19:45Z",
+      "source": "Google News MX",
       "category": "México",
       "thumbnail": null
     },
     {
-      "title": "Suecia fuma tan poco que ha desplomado sus casos de cáncer de pulmón al mínimo. La clave es tramposa: el snus",
-      "link": "https://www.xataka.com/medicina-y-salud/suecia-fuma-poco-que-ha-desplomado-sus-casos-cancer-pulmon-al-minimo-clave-tramposa-snus",
-      "description": "\"Grattis Sverige\" (\"Enhorabuena, Suecia\"). Con esas palabras, Swedish Match, filial de Philip Morris, felicitó al país entero el 16 de diciembre. No es para menos: la proporción de fumadores diarios acababa de bajar del 5 %. No por nada, Suecia es el país de l",
-      "pubDate": "2026-12-21T14:57:10Z",
-      "source": "Xataka",
-      "category": "Ciencia",
-      "thumbnail": "https://i.blogs.es/cdfb17/width_1600/1024_2000.png"
-    },
-    {
-      "title": "El 24 de diciembre vence el plazo que dio Europa para la cartera de identidad digital: la de España sigue en beta",
-      "link": "https://www.xataka.com/legislacion-y-derechos/24-diciembre-vence-plazo-que-dio-europa-para-cartera-identidad-digital-espana-sigue-beta",
-      "description": "Este jueves 24 de diciembre vence el plazo para que cada Estado de la Unión Europea ponga a disposición de sus ciudadanos al menos una cartera europea de identidad digital (EUDI Wallet). Es una aplicación móvil con la que se podrá acreditar la identidad, guard",
-      "pubDate": "2026-12-21T14:50:56Z",
-      "source": "Xataka",
-      "category": "Cultura",
-      "thumbnail": "https://i.blogs.es/72f6b9/dni/1024_2000.jpeg"
-    },
-    {
-      "title": "Arrancará el Servicio Universal de Salud en 2027 con pendientes en gasto y conectividad - Expansión Política",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTUxV1lQWHJMbHFzVXJHYzc5SUQzVjhnYWxxa0ppVHU1OXotZXBPQ3NYQU9mY29WbVExNm5hbFVkcVNfZWdmT2NPb3p6eW5sOWhuVUYwc3h4cFhmcElkQlcyYmlzdVVrN2FESXVIZGI0M1dPMk00RURBRUh2X0VlcXZqVXAySTktX3ViSE9kN3pHT3J10gGiAUFVX3lxTE1ZWmh6OE5LQWlmdEpXTWFRS2pOT2VtXzVTOHZhMi1IXzJvcDItbWRiZlRWejRsMTBIWlFfTXdhdVJ3ZEp4Q1p0RWJKS3pqSGVXZ2xfU0Q3eGZ5QThLLWYzeUJpQWYzZzlZS21GTGVQbDBQb1BINUtweHF1aldHUC11NUMxa0NoV0ZVaTFqNzdtd1ZkXy1TSE5vaWh6Y1UwRUxFUQ?oc=5",
-      "description": "Arrancará el Servicio Universal de Salud en 2027 con pendientes en gasto y conectividad&nbsp;&nbsp;Expansión Política",
-      "pubDate": "2026-12-21T13:24:23Z",
-      "source": "Google News",
-      "category": "Ciencia",
+      "title": "Ejército seguiría en las calles después de 2028: Sheinbaum alista propuesta de Ley de Seguridad Interior - El Financiero",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVVfSFowNjVKQUVxVjZzZURBdk4wQ0oyN01qT0xDN1Y1bElsSGQ2OUVVWUR5emlWUnhZLVc5NDBydjc3V1N0LU1nYk56azdKYkxYcWM3QThmNmNWVXVhblJCXzdxVC1OT1c1QTNlMDVLczVDNVJwVDNjd0FEV19WVTBPMnFGZkFBbkdaOUNjV21KZW1UTjBTc09lNklMVjJLZ2hCVjFTMlBuMHFtZ08tZ3ZIdWtmb0ZFSlBVTGJoR3I?oc=5",
+      "description": "Ejército seguiría en las calles después de 2028: Sheinbaum alista propuesta de Ley de Seguridad Interior&nbsp;&nbsp;El FinancieroSheinbaum buscará en 2027 aprobación de Ley de Seguridad Interior para regresar a cuarteles a la Marina y el Ejército&nbsp;&nbsp;La",
+      "pubDate": "2026-12-21T13:40:24Z",
+      "source": "Google News MX",
+      "category": "México",
       "thumbnail": null
     },
     {
@@ -831,31 +912,13 @@
       "thumbnail": null
     },
     {
-      "title": "Recupere ISR de su aguinaldo - El Diario",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZW1hVHF6b01lMmdidmFEQTd3cVBBdmIwcU9TYTRzX3oxYTZ6SU4xWkFNUV9wSlFpejlMcExCbVpXMThqLXpXajRncmpTM0loQW9VaDdQQnBnVXplLXpMbndnRjBsSGdEVE80XzNOa052eUtkSUNVSW1QODVJSmNYdWhxVkU0bGfSAYwBQVVfeXFMTWItWElNQlJCTUtHOFp4NExTTzlRRWVxSFdDRjZpdE9Pd1dEMVpBcmxlLTcwOHdUWkJ4U2E2cHJuSzNmZzQ5MnpjRUQ3SlpMb0FjSnRnQkl4S1BfbVItdzV4dUFabG1iYVJYNXlCUHZSRzRuZlVLS2ZZaWxBUlRfbVhsQ1NFazBnZ2Naa0Q?oc=5",
-      "description": "Recupere ISR de su aguinaldo&nbsp;&nbsp;El DiarioPROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo&nbsp;&nbsp;Gob MXInicia STyPS Operativo de Vigilancia de Cumplimiento del Pago de Aguinaldo 2026 en todo Q",
-      "pubDate": "2026-12-21T12:00:00Z",
+      "title": "Segunda tormenta invernal provocará lluvias, fuertes vientos y posible caída de nieve - Aristegui Noticias",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWi1iOXdBc1B6SGxvUlYtbWllS2FDcWc3OU1HTE1FTThxOTQzRFBvaG50Y1hNQ2o0V2hEckp4MlljTjQtVTd5aEdval9kbE9MZjZneXRBTnBBTlNJZ3dWOTlGQUxYVkhNelZvVWNDQjBXZlJFUEJ5a1ZKam5TNk1qMlFYSHZSazF4MlU4V29WM3VZVm5KenR3b0o2ZUpwMGNLMEtOUGVsQjJZWTRVa3hPcW1zRy1nQTJZcFFWYXBjS0NYYkRYTWc?oc=5",
+      "description": "Segunda tormenta invernal provocará lluvias, fuertes vientos y posible caída de nieve&nbsp;&nbsp;Aristegui NoticiasSemana navideña con -15 °C y rachas de 100 km/h en México: qué estados enfrentarán heladas, nevadas y evento de “Norte”&nbsp;&nbsp;Meteored Méxic",
+      "pubDate": "2026-12-21T11:30:00Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
-    },
-    {
-      "title": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
-      "link": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
-      "description": "García Ortiz agradece a Pedro Sánchez y a Félix Bolaños la decisión e insiste en que ejerció su responsabilidad “defendiendo al Estado de derecho”",
-      "pubDate": "2026-12-21T11:38:00Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/JGHWYLSEZZEJHGRQZ75WPXUVCM.jpg?auth=58446713bb3b459dd5e8d48df7a5a7a6013fa9b187b4ee93a2e9dc8a93f929ae"
-    },
-    {
-      "title": "La familia que usa el mismo árbol de Navidad desde hace 116 años",
-      "link": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
-      "description": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia.",
-      "pubDate": "2026-12-21T11:15:53Z",
-      "source": "BBC Mundo",
-      "category": "Mundo",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eaae/live/7a6016d0-fd98-11f1-94bd-8ddb2b5fa66b.jpg"
     },
     {
       "title": "CRÓNICA POLÍTICA: “México Merece Más”, la última oportunidad para el PRI y el PAN - Rosy Ramales",
@@ -876,33 +939,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87ae/live/92b7d6d0-f944-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "title": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
-      "link": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
-      "description": "El abogado de la expareja de Ayuso tiene dos meses para recurrir, pero no agotará el plazo. Defiende que no hay razones de justicia ni equidad en el perdón",
-      "pubDate": "2026-12-21T08:48:19Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/37SL6JKALNAWPMUWGYCJ4ULXL4.jpg?auth=572f87c363c214437a14c3ac3d69b213c0aad21c9eb517cb61f3e6bcb0ac7a36"
-    },
-    {
-      "title": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
-      "link": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
-      "description": "Todos los gobiernos en funciones han firmado medidas de gracia, salvo el último de Rajoy y los de Sánchez",
-      "pubDate": "2026-12-21T08:01:02Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/HE5SZJBJP5BTZFJWM32GGQFZVM.JPG?auth=73ace85d1143dc2639326fbfe71826c24338a9872cdd7c5018fce2a77dc016c2"
-    },
-    {
-      "title": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-      "link": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-      "description": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría resultar materialmente desproporcionada”",
-      "pubDate": "2026-12-21T07:59:32Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/XUT3GVQXT5DSNDZB6QMRAOWKJM.jpg?auth=cfaa49abf9ed05a6470dd9ec23197dcdc208b9baa92a8d1b79297586cb302881"
-    },
-    {
       "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
       "link": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
       "description": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
@@ -910,15 +946,6 @@
       "source": "BBC Mundo",
       "category": "Mundo",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Inés García: “Nunca había fantaseado con salir con un futbolista, pero estas cosas pasan”",
-      "link": "https://elpais.com/smoda/2026-12-21/ines-garcia-todo-lo-que-discrimine-a-las-personas-me-parece-repugnante.html",
-      "description": "Acostumbrada a preguntas de moda y de belleza, la creadora de contenido y pareja del futbolista Lamine Yamal sale del banquillo y juega un partido en el que ninguna cuestión es motivo de tarjeta roja",
-      "pubDate": "2026-12-21T04:30:00Z",
-      "source": "El País",
-      "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/3TELUIQJE5A6VM2XFA7R5JBFOU.jpg?auth=de39f535d132c93f370800c4535b7379f0bad3b3767e223ab7d65f4e1c68233f"
     },
     {
       "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
@@ -984,18 +1011,9 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/avengers-doomsday-poster-montage-gallery_wjvd.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
-      "link": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss",
-      "description": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
-      "pubDate": "2026-12-20T09:57:03Z",
-      "source": "BBC Mundo",
-      "category": "Mundo",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23e7/live/2f319b80-fc66-11f1-b7f3-55e8567b0163.jpg"
-    },
-    {
       "title": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto - EL PAÍS",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcDBITGpaNGw3RmQ1OE5MS3lLQzlfWXJvUldwMk9TcURsQnVLekJzTEhpSzFwUXdKUVJtWE0xTmdTdkFmXzE1dlNuRTZVVTBPVWs5dVN5Vl9pRjNldUhmdVM0cko2eVA0dExiTWthRVNXYU5seGZndnNock1WTVJGTGJ6N1htOWtWUzAzdm9GV3RsSVRfMlczdl9OaGlwcXZ6ckw0MnhoUDJPa19XVFZOaThNWDRJdkpDVXpyVFI5Xzk0Ny1MbHRlbExwelBLMG8?oc=5",
-      "description": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto&nbsp;&nbsp;EL PAÍSLa ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias&nbsp;&nbsp;EL PAÍSEl Consejo de Segur",
+      "description": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto&nbsp;&nbsp;EL PAÍSLa ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias&nbsp;&nbsp;EL PAÍSLa ONU se dispone a",
       "pubDate": "2026-12-20T04:30:01Z",
       "source": "Google News MX",
       "category": "Entretenimiento",
@@ -1029,6 +1047,15 @@
       "thumbnail": null
     },
     {
+      "title": "Apple estudia agentes de IA dentro de la App Store - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0RyQXpSTjBqcGNSdHpqVHhXNXpacEZBbDBGYzBfTjNLZWdVbmp1djJiMV9DLTJMa3pON2ZkR1A2YU9XVFdTZVZBdUFSazlhZTVET0VRbXNweWdlaUNzRHZ2Y1diSUxDSVhsQkMyZUF4SUlFVDhCekhoUEVkeXFNWFZaU0k5ZmhI?oc=5",
+      "description": "Apple estudia agentes de IA dentro de la App Store&nbsp;&nbsp;El Ecosistema Startup",
+      "pubDate": "2026-12-07T21:51:34Z",
+      "source": "Google News",
+      "category": "Tech",
+      "thumbnail": null
+    },
+    {
       "title": "¡Luis Miguel anuncia GIRA mundial 2027! Lista COMPLETA de fechas y ciudades donde El Sol dará conciertos - Milenio",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzhvOFNvS29nRFlYdDJpSjQ3UzQ4a2Zxa21aOW9BSDBoWjhHUkFUMEJ6aDdyR0NHc3RFNFhvSm9sNVZCYml6OXFxbnh5RkFpYXR5c0JVenhnSGJiYVVaWXJBMmpxRjZMVU05R1lyckxySDlGTVBGZnJCMXF6Tk1GQWg2cmJ5SlFnQWxteDBtUUZncEt6NzhrS1BhSklwaEVNVGVySHVRZ9IBpwFBVV95cUxPZmFTT3l5cGdTSWRvTkQ0bnFHS1dPLVl0dGpsanowUGxTT21QS25KZlZkUWplbDdfNUx4X2hrVXVUdjB6ZVZ0V1dHSC1nZDhIN0hhbWJXMjI0UEM2eXFyV3dNZ2stS2dnWUVtOU5UcVpsOUtqZmgxSEJiVVl3a2tlUTB5RmFTNzNpcHkyN0ZSeWNjclBNU05sTFlsVC02enVhQUNnNFZJYw?oc=5",
       "description": "¡Luis Miguel anuncia GIRA mundial 2027! Lista COMPLETA de fechas y ciudades donde El Sol dará conciertos&nbsp;&nbsp;Milenio",
@@ -1053,33 +1080,6 @@
       "pubDate": "2026-12-02T15:40:15Z",
       "source": "Google News",
       "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "IPN celebra la Navidad con actividades gratuitas para toda la familia: fechas, horarios y sedes del festival - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmlRUDRsdFBEbi1JaDlqY0N2SjZNU19zaWJycThCZ05qS0ZncWpINnNqSy12Y1gtTXFvLVNtd09iYm1KWURVcnpZaktjeGFQS1ZHbDVUWjZlRHpnR0wta05PZ2xDdU95ajdJaHRGeUZmVjkzblVxZ0ZnSzBpQUZXd1BOeG5KYW0tVnhIcHR4LW5BdFlmTVRGeWs2SWYxZFM2UW9XREZJMHhTcHVjZ3FEYkZ4U3I0c1hSd2psV2xydGlBeExmY1dIUVBSckZHNEFmdWFxU0NvY0xIT0dDVjZQRlE0VdIB_gFBVV95cUxQNEZYdzNmN3c1SVI5Rl9ESWZfU3ZmeTZHdkVyeDdLc1hTZm1RTkVoNFNic0s4YUg0Q01HSXctb0cxX2IwS0xBWVpfN2NyeDJMbWV1MXNJcGVnTTZLRUticEVJc1U4dVZ5OU1CMHRnZ3pZUWJCNWpZb0RIQWZobjhSa0w5YlY2VGpRd2x6a3lFdDFFcUZUejJwbEY5UTFtQXEwMlBUTDFFNzA4bEJFX3hQdEdFZlRtbjVYaW56TUFGNVNEcW81MVRNdnZVNFFBSV9BX3BtdlFYOTNtSTA4M1FIbzg5YUR1QXZ4QXVqSkJ2SzNkSEhaN0h4dUJSdG05Zw?oc=5",
-      "description": "IPN celebra la Navidad con actividades gratuitas para toda la familia: fechas, horarios y sedes del festival&nbsp;&nbsp;Infobae",
-      "pubDate": "2026-12-01T08:00:00Z",
-      "source": "Google News",
-      "category": "Cultura",
-      "thumbnail": null
-    },
-    {
-      "title": "Lilian Rincón: la venezolana detrás de Siri AI de Apple - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE50RDg1eU5uTElvOFRzdy1fLU12R1N6UzJ2cEZJZEw5bmRzV0dKYmY2U1RoeWFtRHdZeWljOGRLN256ejRtNlV3NWJkZTlzTV9KR2VQNmlnYW1qNGJrS2dmeFdVaGhEcVVvLXY3RFA1SXpRZ0NPRlNEY3h1T0lFS3FuNW1IdTFDYjdjWEdR?oc=5",
-      "description": "Lilian Rincón: la venezolana detrás de Siri AI de Apple&nbsp;&nbsp;El Ecosistema Startup",
-      "pubDate": "2026-11-29T08:00:00Z",
-      "source": "Google News",
-      "category": "Tech",
-      "thumbnail": null
-    },
-    {
-      "title": "Festival Internacional de Cine y Creatividad Los Cabos 2026: películas, homenajes y más en el paraíso mexicano - UnoTV",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcUNQbzdTUFZ6LTl4Z0c0NkZFUkE4WkYyRXFwSnF6NWg3VW00T2pnaXpIZ2JUQ1Nhdmc3YWVtTHotX1hoYnVXTGVidlNBc2lzVlpEbndta2twR1V3d1BzXzc0eXBxM3ktWF9UY2wxX1I5VjJ6Szl6dXhoTDB1Ri1JaFh5V3NFMEk3MzlwNHZoRnhOTVRjb3JYOFQ0NHBpRjd3ZVZGdFdraTJNUGVIeDFWVC0yb1Fub2gyV0FpdUw4NTIySGdCZDF0OGpiZmZreUg1QVU1Ni1QTVVRRFRRM1Jzdw?oc=5",
-      "description": "Festival Internacional de Cine y Creatividad Los Cabos 2026: películas, homenajes y más en el paraíso mexicano&nbsp;&nbsp;UnoTV",
-      "pubDate": "2026-11-23T08:00:00Z",
-      "source": "Google News",
-      "category": "Entretenimiento",
       "thumbnail": null
     }
   ]
