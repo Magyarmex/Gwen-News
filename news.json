@@ -1,60 +1,267 @@
 {
-  "generated": "2026-12-26T07:52:46.419281+00:00",
+  "generated": "2026-12-26T14:29:20.602359+00:00",
   "count": 168,
   "articles": [
     {
-      "title": "Las Vegas: de capital del pecado a capital mundial del deporte",
-      "link": "https://www.marca.com/otros-deportes/2026/12/26/vegas-capital-pecado-capital-mundial-deporte.html",
-      "description": "La llegada de la NBA en 2029, con una operación valorada en 13.000 millones de dólares, culmina la transformación de una ciudad que ha conquistado en apenas una década a las grandes ligas estadounidenses y a la Fórmula 1",
-      "pubDate": "2026-12-26T07:41:43Z",
-      "source": "MARCA",
-      "category": "Economía",
-      "thumbnail": ""
-    },
-    {
-      "title": "Iberia e Ikea confirman la pesadilla en Navidad: ambos ciberataques dejan expuestos datos de clientes",
-      "link": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
-      "description": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está",
-      "pubDate": "2026-12-26T07:33:26Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/7945e7/eric-prouzet-nthnc5-z334-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "Amaral: \"En los malos momentos hay que estar todavía más con el Real Zaragoza\"",
-      "link": "https://www.marca.com/tiramillas/musica/2026/12/26/amaral-malos-momentos-hay-todavia-real-zaragoza.html",
-      "description": "El grupo aragonés despide la etapa 'Dolce Vita' con un concierto en Madrid y una edición especial de su último disco, mientras Eva Amaral y Juan Aguirre hacen balance de estos años y adelantan sus próximos proyectos en Tiramillas",
-      "pubDate": "2026-12-26T07:30:07Z",
-      "source": "MARCA",
-      "category": "Entretenimiento",
-      "thumbnail": ""
-    },
-    {
-      "title": "Aday Mara se luce en el 'show' de Shai en Minnesota",
-      "link": "https://www.marca.com/baloncesto/nba/2026/12/26/aday-mara-luce-show-shai-minnesota.html",
-      "description": "El pívot registra un doble-doble en su primer partido de Navidad en la NBA",
-      "pubDate": "2026-12-26T07:26:32Z",
+      "title": "El Boxing Day empieza con el regalo de la temporada",
+      "link": "https://www.marca.com/futbol/premier-league/cronica/2026/12/26/regalo-envenenado-gruev-brinda-feliz-navidad-aston-villa-emery.html",
+      "description": "Los 'villanos', quintos, encadenan ya 13 partidos sin perder en la Liga inglesa",
+      "pubDate": "2026-12-26T14:24:41Z",
       "source": "MARCA",
       "category": "Política",
       "thumbnail": ""
     },
     {
-      "title": "Silvia Intxaurrondo, el euskera y otras lenguas: \"No todos los españoles tienen el español como su lengua materna\"",
-      "link": "https://www.marca.com/tiramillas/sociedad/2026/12/26/silvia-intxaurrondo-sorprende-contar-euskera-lengua-materna-todos-espanoles-espanol.html",
-      "description": "La periodista de 'La hora de La 1' compartió su experiencia personal con el euskera tras las declaraciones de Álvarez de Toledo sobre el uso de las lenguas cooficiales en el Congreso",
-      "pubDate": "2026-12-26T07:04:29Z",
-      "source": "MARCA",
-      "category": "Política",
-      "thumbnail": ""
-    },
-    {
-      "title": "La historia se rinde a LeBron tras ser defendido por su hijo en Navidad",
-      "link": "https://www.marca.com/baloncesto/nba/2026/12/26/historia-rinde-lebron-defendido-hijo-navidad.html",
-      "description": "Es la primera vez que padre e hijo se encuentran en la pista en un 'Christmas Day'",
-      "pubDate": "2026-12-26T07:00:31Z",
+      "title": "Amaral y su vínculo con el fútbol de su querida Zaragoza",
+      "link": "https://www.marca.com/tiramillas/musica/2026/12/26/amaral-vinculo-futbol-querida-zaragoza-video.html",
+      "description": "",
+      "pubDate": "2026-12-26T14:20:09Z",
       "source": "MARCA",
       "category": "Deportes",
       "thumbnail": ""
+    },
+    {
+      "title": "¿Sabías que tu mes de nacimiento puede influir en tu camino hacia el fútbol profesional?",
+      "link": "https://www.marca.com/futbol/2026/12/26/sabias-mes-nacimiento-influir-camino-futbol-profesional-video.html",
+      "description": "",
+      "pubDate": "2026-12-26T14:18:55Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "¿Sabías que el Boxing Day no tiene nada que ver con el boxeo?",
+      "link": "https://www.marca.com/futbol/premier-league/2026/12/26/sabias-boxing-day-ver-box-video.html",
+      "description": "",
+      "pubDate": "2026-12-26T14:18:12Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+      "link": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+      "description": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio. Igual que cuando realizamos un viaje largo en coche paramos para estirar las piernas, los astronautas ib",
+      "pubDate": "2026-12-26T14:00:29Z",
+      "source": "Xataka",
+      "category": "Ciencia",
+      "thumbnail": "https://i.blogs.es/733082/gateway/1024_2000.jpeg"
+    },
+    {
+      "title": "¿Cómo nació el yuri verde? La historia de la mangaka Sumiko Arai y su gusto por el rock de Nirvana",
+      "link": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/la-historia-de-sumiko-arai-autora-de-the-guy-she-was-interested-in-wasnt-a-guy-at-all/",
+      "description": "La pasión de Sumiko Arai por el rock inspiró a Mitsuki y Aya, protagonistas de The Guy She Was Interested In Wasn't a Guy at All.",
+      "pubDate": "2026-12-26T14:00:00Z",
+      "source": "El Financiero",
+      "category": "Economía",
+      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BSj5M4QUzm_innWoHMqJdhnSB-s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OZ5OD4CD3VF6LBCD37DMSWK6CI.png"
+    },
+    {
+      "title": "El Inter desvela cómo fueron las conversaciones con el Barça: \"Lautaro no siguió adelante\"",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/26/marotta-barca-respetuoso-lautaro-siguio-adelante-conversaciones.html",
+      "description": "El presidente del Inter hizo balance del año en Sky Sports",
+      "pubDate": "2026-12-26T13:49:38Z",
+      "source": "MARCA",
+      "category": "Política",
+      "thumbnail": ""
+    },
+    {
+      "title": "Edmilson: “No debemos juzgar a un entrenador de la experiencia de Ancelotti por un solo torneo”",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/26/edmilson-debemos-juzgar-entrenador-experiencia-ancelotti-torneo.html",
+      "description": "El exfutbolista brasileño analiza el proyecto de Flick, pide paciencia con Ancelotti y aconseja a Lamine Yamal que escriba su propia historia sin comparaciones con Messi y Ronaldinho",
+      "pubDate": "2026-12-26T13:49:32Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "\"Leclerc subestimó a Hamilton\"",
+      "link": "https://www.marca.com/motor/formula1/2026/12/26/leclerc-subestimo-hamilton.html",
+      "description": "Juan Pablo Montoya ofrece su dictamen sobre la complicada dinámica interna en Ferrari durante el curso pretérito",
+      "pubDate": "2026-12-26T13:47:57Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "El electrodoméstico que conquista España: ya está presente en 7 de cada 10 hogares",
+      "link": "https://www.marca.com/tiramillas/sociedad/2026/12/26/electrodomestico-conquista-espana-presente-7-10-hogares.html",
+      "description": "La freidora de aire se consolida como el gran fenómeno de las cocinas españolas",
+      "pubDate": "2026-12-26T13:44:09Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "La Araña muta en 'asistente'",
+      "link": "https://www.marca.com/futbol/atletico/2026/12/26/arana-muta-asistente.html",
+      "description": "El argentino es el máximo asistente del equipo rojiblanco en este comienzo de curso",
+      "pubDate": "2026-12-26T13:35:52Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "No se conforma",
+      "link": "https://www.marca.com/futbol/real-madrid/2026/12/26/dumfries-juego-me-gustaria.html",
+      "description": "El jugador del Real Madrid no ha logrado ganarse el puesto con Mou ante el regreso de Valverde al lateral derecho",
+      "pubDate": "2026-12-26T13:30:42Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+      "link": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+      "description": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen ta",
+      "pubDate": "2026-12-26T13:30:27Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/2a81ff/arturo-martinez-milmgfafxvc-unsplash/1024_2000.jpeg"
+    },
+    {
+      "title": "Tortas por Bogarde",
+      "link": "https://www.marca.com/futbol/primera-division/2026/12/26/clubes-laliga-preguntan-bogarde.html",
+      "description": "Valencia, Real Sociedad y Levante son algunos de los equipos que han sondeado su situación",
+      "pubDate": "2026-12-26T13:17:25Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Rusia reanuda los bombardeos sobre Ucrania nada más concluir la tregua navideña",
+      "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+      "description": "Al menos dos personas ha muerto en ataques con drones en Kiev y Zaporiyia, y el alcalde de la capital ha instado a la población a refugiarse. Los dos países habían denunciado vulneraciones previas del alto el fuego",
+      "pubDate": "2026-12-26T13:16:32Z",
+      "source": "El País",
+      "category": "Mundo",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/GPC5CNZAKNH7BBOI5HMEKAONRU.JPG?auth=4a22dd284b22156a47fc7fc1b0987c118680fc3824be09cb80dc38caed899f7c"
+    },
+    {
+      "title": "Kobusch aplaza unos días su hazaña invernal en el Everest por culpa de una mochila",
+      "link": "https://www.marca.com/deportes-aventura/2026/12/26/kobusch-aplaza-dias-hazana-invernal-everest-culpa-mochila.html",
+      "description": "Regresa al Campo Base tras alcanzar los 6.000 metros porque se le rompe una mochila. Volverá en breve a buscar la cima en solitario, sin oxígeno suplementario y por la arista oeste",
+      "pubDate": "2026-12-26T13:15:36Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Koundé recibido como un héroe en Benín",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/26/kounde-recibido-heroe-benin-video.html",
+      "description": "",
+      "pubDate": "2026-12-26T13:14:07Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+      "link": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+      "description": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en ",
+      "pubDate": "2026-12-26T13:00:37Z",
+      "source": "Xataka",
+      "category": "Ciencia",
+      "thumbnail": "https://i.blogs.es/015ab0/europa-ha-encontrado-un-motivo-para-reconciliarse-con-reino-unido-que-los-hijos-de-sus-ricos-estudien-en-oxford-mas-barato/1024_2000.jpeg"
+    },
+    {
+      "title": "Inés Hernand no deja títere con cabeza: \"No tendremos que volver a ver a Abascal en 'La Revuelta', a los otros tres ni a Rufián\"",
+      "link": "https://www.marca.com/tiramillas/sociedad/2026/12/26/ines-hernand-deja-titere-cabeza-discurso-navideno-viraliza-tendremos-volver-ver-abascal-revuelta-otros-tres-rufian.html",
+      "description": "Su ya habitual imitación del tradicional mensaje navideño de Felipe VI con un repaso cargado de ironía, críticas políticas y referencias a los acontecimientos más destacados del año",
+      "pubDate": "2026-12-26T12:58:52Z",
+      "source": "MARCA",
+      "category": "Deportes",
+      "thumbnail": ""
+    },
+    {
+      "title": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
+      "link": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
+      "description": "Rescató valientemente obras maestras del modernismo de la confiscación nazi y apoyó a los artistas más brillantes del siglo XX al comienzo de sus carreras. Entonces, ¿por qué fue objeto de burla?",
+      "pubDate": "2026-12-26T12:37:23Z",
+      "source": "BBC Mundo",
+      "category": "Entretenimiento",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f14b/live/24320f70-e8f8-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "description": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "pubDate": "2026-12-26T12:06:51Z",
+      "source": "BBC Mundo",
+      "category": "Mundo",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd50/live/169f1040-0119-11f2-a460-354617f065bd.jpg"
+    },
+    {
+      "title": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
+      "link": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+      "description": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbri",
+      "pubDate": "2026-12-26T12:00:35Z",
+      "source": "Xataka",
+      "category": "Cultura",
+      "thumbnail": "https://i.blogs.es/d9bce8/img_3504/1024_2000.jpeg"
+    },
+    {
+      "title": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+      "link": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+      "description": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android. Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son a",
+      "pubDate": "2026-12-26T11:02:28Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/219a84/google-pixel-11/1024_2000.jpeg"
+    },
+    {
+      "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
+      "link": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
+      "description": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.",
+      "pubDate": "2026-12-26T10:25:37Z",
+      "source": "BBC Mundo",
+      "category": "Mundo",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39fe/live/cb7837d0-006f-11f2-8c52-1f671fce5fb5.jpg"
+    },
+    {
+      "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+      "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "description": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal,&nbsp;planteaba&nbsp;desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al telé",
+      "pubDate": "2026-12-26T10:00:29Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/bcd149/eva-ivars/1024_2000.jpeg"
+    },
+    {
+      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+      "link": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+      "description": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
+      "pubDate": "2026-12-26T09:30:00Z",
+      "source": "El País",
+      "category": "Política",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/Y2RNKTMUGFFFBJZNL2ZN5AIDGM.jpg?auth=9e333e0fe47e36acc7297d5d9479ed6230e02287e0dbc1ad6129b5a5229a5bd8"
+    },
+    {
+      "title": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+      "link": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+      "description": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El infor",
+      "pubDate": "2026-12-26T09:00:27Z",
+      "source": "Xataka",
+      "category": "Ciencia",
+      "thumbnail": "https://i.blogs.es/3acf37/captura-de-pantalla-2026-12-22-a-las-8.23.00/1024_2000.jpeg"
+    },
+    {
+      "title": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+      "link": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+      "description": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento ",
+      "pubDate": "2026-12-26T08:43:03Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/5bd5a4/nvme-drive/1024_2000.jpeg"
+    },
+    {
+      "title": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+      "link": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "description": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está",
+      "pubDate": "2026-12-26T07:33:00Z",
+      "source": "Xataka",
+      "category": "Tech",
+      "thumbnail": "https://i.blogs.es/7945e7/eric-prouzet-nthnc5-z334-unsplash/1024_2000.jpeg"
     },
     {
       "title": "Casi todos los PC de los 90 tenían un botón \"Turbo\". Su función original era hacerlos más lentos",
@@ -64,87 +271,6 @@
       "source": "Xataka",
       "category": "Cultura",
       "thumbnail": "https://i.blogs.es/ddcfc1/boton-turbo-lento/1024_2000.jpeg"
-    },
-    {
-      "title": "Van der Poel vs Van Aert, dos gigantes y una guerra sin final: así es su Navidad en el barro",
-      "link": "https://www.marca.com/ciclismo/2026/12/26/der-poel-vs-aert-dos-gigantes-guerra-final-asi-navidad-barro.html",
-      "description": "Van der Poel golpea primero ante Van Aert en una rivalidad que vuelve a escribir sus mejores capítulos sobre el barro y que tendrá su desenlace mundialista en Ostende",
-      "pubDate": "2026-12-26T05:59:26Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Josemi Fernández y la paradoja de Caja Rural: “Nosotros casi no sabemos dónde vamos a estar en enero”",
-      "link": "https://www.marca.com/ciclismo/2026/12/26/josemi-fernandez-paradoja-caja-rural-nosotros-sabemos-enero.html",
-      "description": "El director analiza en MARCA el futuro del equipo navarro, la incertidumbre de las invitaciones, la llegada de Higuita y la apuesta por recuperar la mejor versión de Fernando Gaviria",
-      "pubDate": "2026-12-26T05:59:13Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Los 16 récords de un 'niño' llamado Andrea Kimi Antonelli, el piloto del año en la F1",
-      "link": "https://www.marca.com/motor/formula1/2026/12/26/16-records-nino-llamado-andrea-kimi-antonelli-piloto-ano-f1.html",
-      "description": "\"Fue como pasar de nivel en un videojuego y ver toda esa animación, me desbloqueé\", recuerda el piloto de 20 años",
-      "pubDate": "2026-12-26T05:58:57Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "El ‘Boxing Day’ vuelve a lo grande",
-      "link": "https://www.marca.com/futbol/premier-league/2026/12/26/boxing-day-vuelve-grande.html",
-      "description": "Solamente se celebró un partido en la edición de 2025",
-      "pubDate": "2026-12-26T05:58:41Z",
-      "source": "MARCA",
-      "category": "Política",
-      "thumbnail": ""
-    },
-    {
-      "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'",
-      "link": "https://www.marca.com/futbol/valladolid/2026/12/26/real-madrid-aposto-pucela-encuentra-killer.html",
-      "description": "El canterano Arnu, con 10 goles, ya es Pichichi de Segunda, junto a Percan y Álvaro Marín, tras su 'hat-trick' exprés en Almería",
-      "pubDate": "2026-12-26T05:58:27Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Jugar en casa ya no es una ventaja",
-      "link": "https://www.marca.com/futbol/primera-division/2026/12/26/jugar-casa-ventaja.html",
-      "description": "La 2026-27 es la segunda edición menos casera de la historia de Primera",
-      "pubDate": "2026-12-26T05:58:10Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "\"Diego Pablo, 15 años no son nada (o sí)\"",
-      "link": "https://www.marca.com/futbol/atletico/opinion/2026/12/26/diego-pablo-15-anos-son.html",
-      "description": "Simeone, el técnico que cambió la historia del Atlético",
-      "pubDate": "2026-12-26T05:57:56Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "\"Más de tres millones de gracias\"",
-      "link": "https://www.marca.com/mundo-marca/opinion/2026/12/26/tres-millones-gracias.html",
-      "description": "'Comprimidos', por Juan Ignacio Gallardo",
-      "pubDate": "2026-12-26T05:57:41Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
-    },
-    {
-      "title": "Alonso y Riquelme se alían",
-      "link": "https://www.marca.com/motor/dakar/2026/12/26/alonso-riquelme-alian-cox-estara-aston-martin-dakar-2027.html",
-      "description": "El logo de la compañía ya luce en el AMR Dreadnought • Fuentes oficiales de Cox confirman a MARCA la alianza y avanzan que comunicarán en breve su apuesta por el Dakar",
-      "pubDate": "2026-12-26T05:54:53Z",
-      "source": "MARCA",
-      "category": "Deportes",
-      "thumbnail": ""
     },
     {
       "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
@@ -180,7 +306,7 @@
       "pubDate": "2026-12-26T04:30:01Z",
       "source": "El País",
       "category": "Política",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/HKR3TF26GJHJ7PAXGB64H7R2AE.jpg?auth=6398b7bb137c570d19a6fd9327ff5296485ac4312c1c199c3fc227a8f1b3410d"
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/BMLVYN2ZUBFRNL4ZXIXGQK6W5I.jpg?auth=a53dd925ad1f92ecd748de001de118e768fa25c60daaa1e7ee5a8d650a526747"
     },
     {
       "title": "Fin de fiesta: por qué los jóvenes ya no salen de madrugada",
@@ -201,22 +327,13 @@
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/ZZ2XVKAPAJHYXCW2O63RGD7P34.jpg?auth=abab596bd6403696c7ea2acb26745568a2a21e1ee9a45a7e9e94ad1c80ee5270"
     },
     {
-      "title": "El Arrakis de ‘Dune’ no es solo ficción: tres intentos reales de hacer verde el desierto",
-      "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-26/el-arrakis-de-dune-no-es-solo-ficcion-tres-intentos-reales-de-hacer-verde-el-desierto.html",
-      "description": "La Gran Muralla Verde china, el agua fósil de Libia o los pinares plantados en España muestran el coste en agua de transformar las tierras áridas",
-      "pubDate": "2026-12-26T04:30:01Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/554YPODMSNEONIT2OOQ4DSDJGU.jpg?auth=75f61dff80ab42d958da5b92cf64d713c172c6d6f3c5828c9f650134224a458d"
-    },
-    {
-      "title": "Kit Harington, la estrella que nunca quiso serlo: los 40 años del galán de ‘Juego de tronos’ que solo aspiraba a una vida normal",
-      "link": "https://elpais.com/gente/2026-12-26/kit-harington-la-estrella-que-nunca-quiso-serlo-los-40-anos-del-galan-de-juego-de-tronos-que-solo-aspiraba-a-una-vida-normal.html",
-      "description": "De fenómeno televisivo a actor empeñado en escapar de su propio personaje: el británico ha cuestionado la cosificación masculina, ha hablado abiertamente de su adicción al alcohol y ha encontrado en su familia una forma de reconciliarse con la fama",
+      "title": "El sándwich viral que enloquece a los neoyorquinos",
+      "link": "https://elpais.com/eps/2026-12-26/el-sandwich-viral-que-enloquece-a-los-neoyorquinos.html",
+      "description": "Henry Laporte ensayó por primera vez la receta de su versión del clásico ‘french dip’ en el verano de 2025. Un año y medio después, su restaurante, Salt Hank’s, donde solo se sirve este bocadillo, es un fenómeno; y él, una celebridad",
       "pubDate": "2026-12-26T04:30:01Z",
       "source": "El País",
       "category": "Entretenimiento",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/4GUOY2VJUVAHNJYVIGNSY7MQFE.jpg?auth=bd472551e9b344d610d756761880b80051e916bc9e7f8e84e4c342d8af96b1c1"
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/56HNWJW4IRH2HD72YYAQ4TRMU4.jpg?auth=0fcd3e6c3f0b24020843884b573bc28820f4c7feaeb95f78579396afa08dda92"
     },
     {
       "title": "Gobiernos ultras, recesión económica",
@@ -226,24 +343,6 @@
       "source": "El País",
       "category": "Política",
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/KH3NO57AHVD7BCWMC56TMKCOK4.jpg?auth=f5d0877c37737b2f0c85dfe47dc268a01291ddf46ebcf0e601675a99814f3753"
-    },
-    {
-      "title": "La historia del peor disco de David Bowie: su debut en España, la canción que borró y un intento de rehacerlo antes de morir",
-      "link": "https://elpais.com/icon/2026-12-26/la-historia-del-peor-disco-de-david-bowie-su-debut-en-espana-la-cancion-que-borro-y-un-intento-de-rehacerlo-antes-de-morir.html",
-      "description": "En 2027 se cumplen 40 años de ‘Never Let Me Down’, el álbum que demostró que el genial artista también era falible. Pese a su entusiasmo inicial y las buenas ventas, no tardó en renegar de él",
-      "pubDate": "2026-12-26T04:30:00Z",
-      "source": "El País",
-      "category": "Entretenimiento",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/C4543IFT5FBPPIMROV7OKIF3VA.jpg?auth=9bc0f7bf6da65d5069a82bce3533612537d131bd9af04a00125db4581a17c3dd"
-    },
-    {
-      "title": "Seis espumosos para todos los gustos y edades a partir de 7,45 euros",
-      "link": "https://elpais.com/gastronomia/2026-12-26/seis-espumosos-para-todos-los-gustos-y-edades-a-partir-de-745-euros.html",
-      "description": "Es el momento de alzar la copa y brindar: diciembre concentra más de un tercio del consumo doméstico anual de espumosos en España",
-      "pubDate": "2026-12-26T04:30:00Z",
-      "source": "El País",
-      "category": "Mundo",
-      "thumbnail": "https://imagenes.elpais.com/resizer/v2/AVWIHOIS3NADDN5Z4YAQI46NB4.jpg?auth=de126543b9f08967b130452478ec2b08f1356bfee13fe85b86c59dbb634c695b"
     },
     {
       "title": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
@@ -264,6 +363,15 @@
       "thumbnail": "https://imagenes.elpais.com/resizer/v2/MNNBBEQPPRCNRAYJUJ5H75MHOI.jpg?auth=7bbd8cd137d6043207c288f53235f5ebb36633c91b568a9b1ecf8830804b7edc"
     },
     {
+      "title": "La historia del peor disco de David Bowie: su debut en España, la canción que borró y un intento de rehacerlo antes de morir",
+      "link": "https://elpais.com/icon/2026-12-26/la-historia-del-peor-disco-de-david-bowie-su-debut-en-espana-la-cancion-que-borro-y-un-intento-de-rehacerlo-antes-de-morir.html",
+      "description": "En 2027 se cumplen 40 años de ‘Never Let Me Down’, el álbum que demostró que el genial artista también era falible. Pese a su entusiasmo inicial y las buenas ventas, no tardó en renegar de él",
+      "pubDate": "2026-12-26T04:30:00Z",
+      "source": "El País",
+      "category": "Entretenimiento",
+      "thumbnail": "https://imagenes.elpais.com/resizer/v2/C4543IFT5FBPPIMROV7OKIF3VA.jpg?auth=9bc0f7bf6da65d5069a82bce3533612537d131bd9af04a00125db4581a17c3dd"
+    },
+    {
       "title": "La palabra cara",
       "link": "https://elpais.com/eps/2026-12-27/la-palabra-cara.html",
       "description": "La podemos tener de susto, de sorpresa, de cansado, de niño bueno, de hereje, por no decir de culo",
@@ -275,7 +383,7 @@
     {
       "title": "Reportan avistamiento de buque de guerra de EU frente a costa de Cuba; pasajero avista el navío - El Universal",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRldBckNEamFZQ2Z0SzhHNm9wX1pSM21zbTZQcVhNUm5qbDVnWjdaWXVtb2NhQ3g2cE40VktxN2lCZUZCUjNoQ1dMMmU1Wm5rU1psMl9XRWJEYTBZTld6UEJaMzhkczFCSW1uY2Q5Z0pnRDhlaFFrdkxWY1BHeTdpREVuSWpqRnFIWGM0cVFUNDgxNGZQTm43eE5pVXNwVDBfd2NWWk5zbFR1cDJ6bE1mZFhDSFBUTjdiMTUtXzd1c1J6cUFQNnNxRjFFZlrSAeABQVVfeXFMUHlCRGdZeWx2dDJWR3dFRldhNzhkYllCcnVxTUdLd1RNUVpxOEFPTUZPclEwd1FlUlNFa1p5N1hlUDdienhKMUFMQlZ5N3RVYjMyMDgzeHNDUGt2SjBYMEJjSmozQXJtR0NKV2hCSWlOMV94ZGhyNkxBQ0lITE03ek5pX2xVM0ZhdERMd2xoemhCMm1EODhaX01JQ2JodHFiNzJSdnlTUDRFajFxV0QxdG5oTHBoVXE2Z281UTV4SUEtRmx3NDhqT1NxX2w0SXhjSzZSNDdiSkVpMzZYaHF2SUs?oc=5",
-      "description": "Reportan avistamiento de buque de guerra de EU frente a costa de Cuba; pasajero avista el navío&nbsp;&nbsp;El UniversalLos pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba&nbsp;&nbsp;EL PAÍSBuque de EU navega cerca",
+      "description": "Reportan avistamiento de buque de guerra de EU frente a costa de Cuba; pasajero avista el navío&nbsp;&nbsp;El UniversalAvistan buque de guerra de EU a 12 kilómetros de la costa de Cuba&nbsp;&nbsp;La JornadaDe “tomar Cuba” a decidir “en semanas” si lanzará un a",
       "pubDate": "2026-12-26T03:57:06Z",
       "source": "Google News MX",
       "category": "México",
@@ -338,7 +446,7 @@
     {
       "title": "Claudia Sheinbaum alerta por frente frío 14 y segunda tormenta invernal con heladas en 13 estados - La Jornada",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcmU5a0tGdmVIc19mUm9jSDg2eXhQZFdWUEhEUjRTYnZab0Y5YV9raDd5VUxQdl96ZGdTVGNZazlpNlFhWjZldVhTLUlkM3JJQ0h2dzlzWkRwUjNCT25pREtCUTNnYU9CVktkTVV3bllkdHBhNnN6djhQSE0zRmtEQmJGQzFOQkd3WkNoei13YXM4Q190bS04ZWlNdmh5dk9uemJDOFZ6Yy1WY1huZXk1U0RSaHBlbFNnbTJjOGtVQVc1X0xFdVg5ek9hQUd5NTEyWV9pYlV0Rmp5MmNhTjRnTHkzS0ZybHc?oc=5",
-      "description": "Claudia Sheinbaum alerta por frente frío 14 y segunda tormenta invernal con heladas en 13 estados&nbsp;&nbsp;La JornadaEl frente frío 15 traerá lluvias y heladas a México este fin de semana del 26 y 27 de diciembre&nbsp;&nbsp;Meteored MéxicoAlerta CSP por efec",
+      "description": "Claudia Sheinbaum alerta por frente frío 14 y segunda tormenta invernal con heladas en 13 estados&nbsp;&nbsp;La JornadaSheinbaum alerta por clima extremo en México: Frente frío 14 y tormenta invernal traerán heladas y lluvias&nbsp;&nbsp;El FinancieroEl frente ",
       "pubDate": "2026-12-26T02:25:00Z",
       "source": "Google News MX",
       "category": "México",
@@ -356,7 +464,7 @@
     {
       "title": "De los mexicas al mundo: Claudia Sheinbaum destaca la historia y las 100 variedades de la nochebuena - La Jornada",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pGdkdEZFB6bXFFaUNkQ01ZTUJwekdHTGc3MV9TSDF6UFNMS3VjOGVTVVNtbUhzTmh3R0RheGpZMHhXRDZiXzQ5cmZORkRlYVRxU080NnJDZHFMcEdRUjE1bTNnRnFyVXBGV2lacGd3WFI1bTlYOTItYm1adlpnby11V2htaEQzOHFmQWV3R2pfVnhpdmtNLWhNYU81eHVOSDJpcXBWOHVEc2FiNjVpc0Y0dzYtSjg0WXN4dE1KVXEyM3pnajNJa29NVG9lSzZ2YUxZVlo4V1BjZHNISjVRV2R1MA?oc=5",
-      "description": "De los mexicas al mundo: Claudia Sheinbaum destaca la historia y las 100 variedades de la nochebuena&nbsp;&nbsp;La JornadaSheinbaum y Jesús María Tarriba comparten historia de la flor de nochebuena; destacan origen mexicano&nbsp;&nbsp;El UniversalCinco pasos p",
+      "description": "De los mexicas al mundo: Claudia Sheinbaum destaca la historia y las 100 variedades de la nochebuena&nbsp;&nbsp;La JornadaSheinbaum y Jesús María Tarriba comparten historia de la flor de nochebuena; destacan origen mexicano&nbsp;&nbsp;El UniversalLibros de aye",
       "pubDate": "2026-12-26T02:08:00Z",
       "source": "Google News MX",
       "category": "México",
@@ -365,7 +473,7 @@
     {
       "title": "Tragedia en Perú: Alud sepulta autobuses y deja 73 muertos; continúa búsqueda de desaparecidos - El Financiero",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUphd1FsMW5LMW1aZVZmODJadFYwand5VGh3VE9Wakpta2MtbG0yYXgzQk1MdjR0U0QtSE1Rd1N1Vi1UN2RqZE0zNHNMWXJFTG4zR3NDOTNQcnFaekMwSlV3eTNlSkhOZmRIWXBJVFlZNktMZks0ei1NRm1FSXRZS29QOGZHZjcxejJLSzBfZmtzY2pYWXpOMEJHSTJNV01PQ1NRV2gtTUlyTGxfYk5oVTBORFI3YUJkTmV0ZkZNUWF0UFN0X2NOUFZucUgwN1NUbTVlYTZSRWdwdw?oc=5",
-      "description": "Tragedia en Perú: Alud sepulta autobuses y deja 73 muertos; continúa búsqueda de desaparecidos&nbsp;&nbsp;El FinancieroSube a 73 cifra de muertos en Perú por avalancha de lodo tras intensas lluvias&nbsp;&nbsp;DW.comSube a 73 la cifra de muertos y a 60 la de de",
+      "description": "Tragedia en Perú: Alud sepulta autobuses y deja 73 muertos; continúa búsqueda de desaparecidos&nbsp;&nbsp;El FinancieroSube a 73 la cifra de muertos y a 60 la de desaparecidos en Perú por avalancha de lodo tras intensas lluvias&nbsp;&nbsp;YahooSuben a 73 los m",
       "pubDate": "2026-12-26T02:07:00Z",
       "source": "Google News MX",
       "category": "México",
@@ -410,7 +518,7 @@
     {
       "title": "Restringen tráfico aéreo en Miami - Reforma",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52RlgzMFN3YjIzdDF3WTVuWTl5cWl6MzVGb25vQUo5NkdVWmdMdl9NQkVUQmpHbVdubnFWZFFESk9qMW4yVWc4S2ZGbEVNMGVTUjFEVTBweW5IUUptYTRyNHlfd0JPWjMzcW9YWjc4czZRSmQ5eVE?oc=5",
-      "description": "Restringen tráfico aéreo en Miami&nbsp;&nbsp;ReformaEstados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"&nbsp;&nbsp;El MundoFAA restringe tráfico aéreo en Miami, Florida, por \"operaciones especiales\"&nbsp;&nbsp;Milenio¿Qué traman?",
+      "description": "Restringen tráfico aéreo en Miami&nbsp;&nbsp;ReformaEstados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"&nbsp;&nbsp;El MundoFAA restringe tráfico aéreo en Miami, Florida, por \"operaciones especiales\"&nbsp;&nbsp;MILENIOLa FAA orden",
       "pubDate": "2026-12-26T01:42:36Z",
       "source": "Google News MX",
       "category": "México",
@@ -464,7 +572,7 @@
     {
       "title": "Otro accidente por pirotecnia en la GAM: menor sufre quemaduras mientras lanzaba cohetes - UnoTV",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblZjY3pwSEdScmJIQTQyQkpyX29la1FxYmhIeXpRYlU2VExiR0hGb2puUHJjQVhDeW5zZnRITWRPNjh1cWJkRy0tTms2LUUwbnJDYWZSRzZNaDk1eGI1S3RHOHZydFdkWE4tSVdZN3pzZWJhMXNzZGN2bzdBaDM4WW1hVV95bl9KaDNGcVpPNEprWl9IWnVDRTNoUUV1ZTJRMFRaei1nbDZPRTZ6TzVEa1hlSVBLSWp3QzNqUEJLaGZaSG9wblFaeXd4MmNSU25o?oc=5",
-      "description": "Otro accidente por pirotecnia en la GAM: menor sufre quemaduras mientras lanzaba cohetes&nbsp;&nbsp;UnoTVFallece uno de los heridos por la explosión de pirotecnia en un auto en Ciudad de México&nbsp;&nbsp;EL PAÍSOtra explosión en un cortejo fúnebre deja dos le",
+      "description": "Otro accidente por pirotecnia en la GAM: menor sufre quemaduras mientras lanzaba cohetes&nbsp;&nbsp;UnoTVFallece uno de los heridos por la explosión de pirotecnia en un auto en Ciudad de México&nbsp;&nbsp;EL PAÍSFallece Joven Hospitalizado tras Explosión de Pi",
       "pubDate": "2026-12-26T00:28:16Z",
       "source": "Google News MX",
       "category": "México",
@@ -489,20 +597,11 @@
       "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/1JJYVeoGMHFCWiSj8cIwdHyJLFY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/V3SUHDP5ABBQ7NPLHSWUGDH2R4.png"
     },
     {
-      "title": "‘Pensó que yo le estaba golpeando’: Así fue como el DIF intentó quitarle a sus hijos a Federica Quijano",
-      "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/25/asi-fue-como-el-dif-intento-quitarle-a-sus-hijos-a-federica-quijano/",
-      "description": "Federica Quijano recordó la intervención del DIF y habló sobre las dificultades que enfrenta como madre de un joven con autismo.",
-      "pubDate": "2026-12-25T23:29:42Z",
-      "source": "El Financiero",
-      "category": "Economía",
-      "thumbnail": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-dTykqIdw4iSpOYPKvKVh4ySsUw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ENZOPUEMNZHTNN53KWIXOYBCLM.jpg"
-    },
-    {
-      "title": "Da TEPJF 'Navidad' a 'Andy': avala recorridos en Tabasco - Reforma",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRUFNZ21GOERZRjlzTVdPbURxZXI1LV9NTkV2Y0FWQ25oaHlJTFAxUl9lUi1EM1pmVnNhcldlV3RKa1JzRnNiajI3TGpYaFVSdUV6RUVTc2gzdkZ3OWQ5eEJraFBuem5VMmFuLVd1SGdBYTFWMk9nazRpejBDdEE4OFJnTUMyUUpKcERSVURR?oc=5",
-      "description": "Da TEPJF 'Navidad' a 'Andy': avala recorridos en Tabasco&nbsp;&nbsp;ReformaTribunal Electoral resuelve que \"Andy\" López Beltrán no incurrió en actos anticipados de precampaña&nbsp;&nbsp;Expansión PolíticaTribunal Electoral da luz verde a recorridos de 'Andy' L",
-      "pubDate": "2026-12-25T22:31:17Z",
-      "source": "Google News MX",
+      "title": "AMLO rompió su retiro cuatro veces en 2026: Venezuela, Cuba, una carta a Trump y la presentación de su libro Pueblo - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRUVNRDR4YzI0QVZIOHNQM3dVU2hENXg5akRQSEJiYmo1V1haajZfd0dZQ1o3SzVsLXl3YXByazd6bmF5aERfV0NoLURHMm5XWkYxMHcwbDNaaEVQam1oRFJ5YUN2X1lYUHhKUVJ4U0RrSTZzbWZYQi1vLUluSDJvZkRSTWVSeWs5RHI0NWNiS1k2YzNXdlZpaU5wejI2Z19RVnhDT3pVQ29WWGhzTVFleHd4QTFRMzZ0TUgtaUZXdUNyc3NRY1RzVi1IX3hUc29LandYdWt0YUwtWkszcUJ4Q0NnY0IyMXI3a2Nj0gGGAkFVX3lxTE9nQUJUWFpCbzdMcjhGeFpvTlJkUHlSQ0ZOd1dscEwyVUpEdTBqcUVVN1RzX3hTN2FhUUhoTGIyOGtyaTlXWXEyVmVoNWtkN0w4ZWd1NTNxdGRmZmlWMkVXUXc1Um1tOEpDOHA2a0xlX0pKNXhnY0JDQUdITUZZQjB0TENRX095YTR6S2ZIOWgtWUV4Y3Z5OXFERkFOVGQxNnJoX0dzWUdxTkxMbEdTVlpGbHA4WXl1bWRHNFdVOWNsd2V6a0dsY3Jkc2pMYWRYSzRMaGJPYnNEME9VZWhoNFpxRHBYM2MzN21MZDB1eE9wY1ozXzJYQnB6ZmVSM2FmRUpXSEl1OFE?oc=5",
+      "description": "AMLO rompió su retiro cuatro veces en 2026: Venezuela, Cuba, una carta a Trump y la presentación de su libro Pueblo&nbsp;&nbsp;Infobae",
+      "pubDate": "2026-12-25T23:15:00Z",
+      "source": "Google News",
       "category": "Política",
       "thumbnail": null
     },
@@ -514,15 +613,6 @@
       "source": "BBC Mundo",
       "category": "Mundo",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "title": "Asamblea Nacional de Cuba agradece postura de diputados mexicanos contra amenazas y bloqueo de EU - La Jornada",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYVI5ckx2OFFGRnVINnR4eS1ZS1FrWWJGUlJqZVFOY3JqWUYwNWM3Q0I1bkV6TVlmQy1odGlkdWhuVERZZVAwRTZFOFd2eXVUVmJDLTJBWVBSWEFKRE1hVWt1T3hidFV0ZDlHMThuN3dGY0tVOVNWdGhBUW1pUDkzMHRKd2xCbms5VGdSVGNrbFZYTDBYVU1LM0ZSYV9tTUdCUVpITWhGZS1EaVNaZUV6V2lxd3J1S0l3S2ZmZGVLZkJXbEZIRnNCbzlFSG9jUUpQT05pald5bmJQRGlkWVh0TFhobEdreHM?oc=5",
-      "description": "Asamblea Nacional de Cuba agradece postura de diputados mexicanos contra amenazas y bloqueo de EU&nbsp;&nbsp;La JornadaEL SENADO DEBE RESPALDAR A LA PRESIDENTA SHEINBAUM EN EL POSICIONAMIENTO QUE FIJE ANTE LA CRISIS EN CUBA: CHAVIRA&nbsp;&nbsp;Senado.gob.mxShe",
-      "pubDate": "2026-12-25T22:19:00Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
     },
     {
       "title": "\"Teníamos días recibiendo amenazas\", alcalde de Cerro de San Pedro confirma homicidio de su padre - Expansión Política",
@@ -554,7 +644,7 @@
     {
       "title": "China exige a EU frenar amenazas militares contra Cuba; \"seguirá apoyando firmemente\" la soberanía de la isla - La Jornada",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTGFTWWIzZ0V3QjN2bDYwX0J5RlBobjR2aVRIcDFlUEQ1TzZFWXlVejctb1M1VnAyOHBrTWs0OFhLalJ6UzFKRTNGTXRMRGtmazV3Qy1xeGpScC1WNXZnNU9FUHBGRmNDNVJqUkVTeUEwR2x5RFBGZ1VLa2RNWXpIMzBOeHBBOFpTeC1QRER2MnZzMHA5VkdDcTRKbURDdktOcklfT0dndE5uajdIRDk1NFpnQkR3eW5mWElWTDVWODB3Z2pMVUI2MmEwY1lQVjFrS1ZSd0RhQk5hUWhqeE15bG9URkhjb0hvRkRlejJ4OElJSEdEVTJjV2hFNkZHMzFk?oc=5",
-      "description": "China exige a EU frenar amenazas militares contra Cuba; \"seguirá apoyando firmemente\" la soberanía de la isla&nbsp;&nbsp;La JornadaTeme sector privado de Cuba ser blanco de sanciones de Trump&nbsp;&nbsp;ReformaChina se mete en el conflicto entre EU y Cuba; exi",
+      "description": "China exige a EU frenar amenazas militares contra Cuba; \"seguirá apoyando firmemente\" la soberanía de la isla&nbsp;&nbsp;La JornadaTeme sector privado de Cuba ser blanco de sanciones de Trump&nbsp;&nbsp;ReformaChina exige a Washington frenar la amenaza militar",
       "pubDate": "2026-12-25T17:34:00Z",
       "source": "Google News MX",
       "category": "Política",
@@ -568,6 +658,15 @@
       "source": "Xataka",
       "category": "Entretenimiento",
       "thumbnail": "https://i.blogs.es/830ef8/img/1024_2000.jpeg"
+    },
+    {
+      "title": "Tormentas en EU dejan casi 10 mil vuelos con retrasos y más de 700 cancelaciones en Navidad - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWE9MczdxYmtIMDNwWTFXRDc3UkNiUGxuUWJ5N0x2eHEyTldMb0NsdUx1ZE10b19DZFo2em83Tms3VklBM1RiZDZRMXhTR2dpOGdIWjBUczBJVzFUcTNodlRPaVRhUzhwQUY2d0EyTGdfaEp0cEVaLWNERUFTMFBsR0dmX180b1lUYkxjX3FoVG1mTkczYXJ4bjIzM1pjU3lZQUJjM1VTNmxsa2JHM192YkU4SklXbDJtdl83c0FhZkc5TmZyWGN2bW5BeHV5YXRUdHNZSFluQzBLckk?oc=5",
+      "description": "Tormentas en EU dejan casi 10 mil vuelos con retrasos y más de 700 cancelaciones en Navidad&nbsp;&nbsp;La JornadaTormenta en nochebuena afecta a miles de viajeros&nbsp;&nbsp;VIXTormentas trastocan los viajes navideños&nbsp;&nbsp;El UniversalYa van más de 1,687",
+      "pubDate": "2026-12-25T17:21:00Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
     },
     {
       "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
@@ -590,19 +689,10 @@
     {
       "title": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa - EL PAÍS",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLVYxQVd4c2pXenRTdFVPRkpXbmZFSGhkaXVaSUY2YVlmcldPT3dhbllNbE40akU0d2xjSVlnSnlBY0NkejFVWFBnVHpIaFBKT2htUjgxRW9mZnBzdC1QTWRuT3FGc1BBWDg3Ui1xYVQtVFFDcFFBRzRjOFVwT1B6VjhoY2VCcXAyYmxvV19MMkM2MzlWZW91WlVR?oc=5",
-      "description": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa&nbsp;&nbsp;EL PAÍSMarina y SSPC detienen en Culiacán a cuatro presuntos integrantes del tercer nivel de Los Mayos&nbsp;&nbsp;Gob MXFuerzas federales mexicanas capturan a 4 personas ligadas a facción del Ca",
+      "description": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa&nbsp;&nbsp;EL PAÍSMarina y SSPC detienen en Culiacán a cuatro presuntos integrantes del tercer nivel de Los Mayos&nbsp;&nbsp;Gob MXCaen 4 sujetos vinculados con \"Los Mayos\" en Culiacán&nbsp;&nbsp;UnoTVDeti",
       "pubDate": "2026-12-25T15:47:54Z",
       "source": "Google News MX",
       "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Rusia alertó a Finlandia de que un misil atravesaría su espacio aéreo - El Financiero",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2lGQ0pfTWlIdVNvazZuS3pzSVp4OVI3T3VHbWxfRk9KUFNlSVhwazlKOG5FQnIxMkdQd0hxdlhWLS10TmVacUludC1VWUotREZFYk84Sk5YMlVpY1RsYjNsUzdwNmh0RUFjam1OZXpSX3l5QWtUVHJDbkxhZUFkSVJaYmlVZkdnSkdUODdjWGk0UDJxVklmc3hFdEkteFlTd0xJN3JhQzQ4c3gxYjFhU3hxRzNRbE1SR0VF?oc=5",
-      "description": "Rusia alertó a Finlandia de que un misil atravesaría su espacio aéreo&nbsp;&nbsp;El FinancieroFinlandia dice que derribó un misil de crucero ruso que violó su espacio aéreo&nbsp;&nbsp;CNN en EspañolLa OTAN dice que reforzará sus defensas tras la violación del ",
-      "pubDate": "2026-12-25T15:32:10Z",
-      "source": "Google News MX",
-      "category": "Ciencia",
       "thumbnail": null
     },
     {
@@ -615,22 +705,13 @@
       "thumbnail": "https://i.blogs.es/06b156/corazonn/1024_2000.jpeg"
     },
     {
-      "title": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-      "link": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-      "description": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE. La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razonables\" y que, además, había avisado tarde",
-      "pubDate": "2026-12-25T14:00:27Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/fa23ed/pexels-sora-shimazaki-5926389/1024_2000.jpeg"
-    },
-    {
-      "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-      "link": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
-      "description": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar.",
-      "pubDate": "2026-12-25T13:59:15Z",
-      "source": "BBC Mundo",
-      "category": "Mundo",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a6e/live/be499280-fee3-11f1-b462-6bbda1ac84cb.png"
+      "title": "Finlandia afirma haber derribado misil crucero ruso sobre su territorio - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFNNc2dZREZYMlZvSVpZQ29QUHZKRjM2TDRrV2lMWVI2VElTVmNsaVBBTHl2a1pibk9fRU8ySXRkaHQ5ZkdxWTlNLVdMLTJPcm9WUVZhRzdMTnhlalFJcEhreVBtNG1ldGlXTXVKRVlORTVVZFJQUFVKTl9BUGFqNHIzenY1d3FGNzZxWXdjWDIyRDQ0T1hvVENZb2dhTVowQnNsUmVld0NpbWszODJVR3MwOWIycEZkM0FpeUZubG4?oc=5",
+      "description": "Finlandia afirma haber derribado misil crucero ruso sobre su territorio&nbsp;&nbsp;La JornadaFinlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso&nbsp;&nbsp;EL PAÍSFinlandia dice que derribó un misil de crucero ruso que",
+      "pubDate": "2026-12-25T14:11:00Z",
+      "source": "Google News MX",
+      "category": "Ciencia",
+      "thumbnail": null
     },
     {
       "title": "‘Harry Potter y la Piedra Filosofal’ (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
@@ -642,15 +723,6 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Harry-Potter-critica.jpg?fit=1024%2C614&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
-      "title": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
-      "link": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-      "description": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei, CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’, llamó a ralentizar el desarrollo de nuevos",
-      "pubDate": "2026-12-25T13:00:31Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/47ee4e/photo-1655635643617-72e0b62b9278/1024_2000.jpeg"
-    },
-    {
       "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
       "link": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
       "description": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
@@ -658,15 +730,6 @@
       "source": "BBC Mundo",
       "category": "Mundo",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20ea/live/3d8afbe0-d3c6-11f1-a701-fddedf244c16.jpg"
-    },
-    {
-      "title": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa",
-      "link": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
-      "description": "La app de Xbox para PC tarda, según Xbox, 10,7 segundos en llegar a la pantalla de inicio en una ROG Ally X20. Con el rediseño de noviembre, la espera baja a 4,6 segundos y, con la versión que acaban de reescribir en Rust, a 1,7. Esta nueva versión llega apena",
-      "pubDate": "2026-12-25T12:30:25Z",
-      "source": "Xataka",
-      "category": "Cultura",
-      "thumbnail": "https://i.blogs.es/3c7bc9/rust/1024_2000.jpeg"
     },
     {
       "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
@@ -678,40 +741,13 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0812/live/6c84d510-f95f-11f1-86f1-6bc2a33d8627.jpg"
     },
     {
-      "title": "Temo convertirme en el padre que no deseo en Navidad",
-      "link": "https://www.xataka.com/opinion/temo-convertirme-padre-que-no-deseo-navidad",
-      "description": "\"Aberfan, ¿te suena Aberfan?\". Uno busca esa sonrisa, esos ojos iluminados, esa magia flotando en el salón la mañana del 6 de enero; pero lo que le acaba preguntando a su hijo de cinco años es si le suena un remoto pueblo galés que fue sepultado en 1966 por un",
-      "pubDate": "2026-12-25T12:00:28Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/1a7475/xataka-opinion-padre-navidad-carbon/1024_2000.jpeg"
-    },
-    {
-      "title": "El ladrillo se ha convertido en el refugio de las grandes fortunas. Y eso ha disparado la inversión inmobiliaria a cifras récord",
-      "link": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
-      "description": "Al repasar las inversiones inmobiliarias registradas en España entre enero y septiembre, la consultora CBRE se ha encontrado con una sorpresa: ese enorme flujo de activos supera ya los 16.300 millones de euros. No solo supone un 25% más que durante el mismo pe",
-      "pubDate": "2026-12-25T11:30:00Z",
-      "source": "Xataka",
-      "category": "Economía",
-      "thumbnail": "https://i.blogs.es/c89f5f/c-dustin-91aqt9p4mo8-unsplash/1024_2000.jpeg"
-    },
-    {
       "title": "Urbi et Orbi: León XIV llama a “despertar” las conciencias y a actuar con humanidad - Vatican News",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXJwUnIzeGdiek5rRF9zSzBiRjg0cU8zNEFSVVdxaTdPMENJOEVDMHRzN21aNDRGSFVxSmZobFJBRUtpOFZESDBVT05yazNzczE0N1hNNVRJQkRPbmZsWGpKc0dtS3RRZXI3WnBfQ2N6TDdRa25rZDFNUzVXNUVkaHZXQVFRcG96dlp2d3ZDODAtV19jS3lleEVjZWdJSWtqRkpyNUtRNDI1M2x2VzlvSw?oc=5",
-      "description": "Urbi et Orbi: León XIV llama a “despertar” las conciencias y a actuar con humanidad&nbsp;&nbsp;Vatican NewsPapa León dedica mensaje de Navidad a niños de Gaza, Ucrania y Sudán&nbsp;&nbsp;Sopitas.comEl Papa llama al \"despertar de las conciencias\" ante la \"oscur",
+      "description": "Urbi et Orbi: León XIV llama a “despertar” las conciencias y a actuar con humanidad&nbsp;&nbsp;Vatican NewsPapa León XIV Pide Solidaridad en Misa de Navidad&nbsp;&nbsp;VIXPapa León dedica mensaje de Navidad a niños de Gaza, Ucrania y Sudán&nbsp;&nbsp;Sopitas.c",
       "pubDate": "2026-12-25T11:24:56Z",
       "source": "Google News MX",
       "category": "Ciencia",
       "thumbnail": null
-    },
-    {
-      "title": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
-      "link": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
-      "description": "La Navidad es una de las fechas del año en las que más botellas de champán abrimos. Esto implica el temido momento de quitar el corcho. Hay quien lo hace con miedo y muchísimo cuidado, pero también quien casi se lo toma a broma y deja que el tapón salga voland",
-      "pubDate": "2026-12-25T11:00:27Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/dda108/abrir-champan/1024_2000.jpeg"
     },
     {
       "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
@@ -723,24 +759,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg"
     },
     {
-      "title": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
-      "link": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "description": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas por reglas fijas. ¿Pero el derecho? En rea",
-      "pubDate": "2026-12-25T10:00:27Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/022a89/photo-1603796846097-bee99e4a601f/1024_2000.jpeg"
-    },
-    {
-      "title": "En 1882 la electricidad necesitaba demostrar que era segura. Así que en EEUU alguien se inventó el árbol de Navidad luminoso",
-      "link": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
-      "description": "A estas alturas del año es probable que tengas en el salón, el balcón o quizás el jardín un bonito árbol iluminado con luces de colores. Y seguramente sea así porque llevas toda tu vida haciendo lo mismo: llega diciembre y toca sacar el abeto artificial de la ",
-      "pubDate": "2026-12-25T09:00:00Z",
-      "source": "Xataka",
-      "category": "Tech",
-      "thumbnail": "https://i.blogs.es/38f330/mike-cox-3uqybrpwpso-unsplash/1024_2000.jpeg"
-    },
-    {
       "title": "Dwayne Johnson confirma el final de ‘Jumanji’: «Pedí que que cortaran a Kevin Hart de la peli»",
       "link": "https://hipertextual.com/cine-television/dwayne-johnson-confirma-el-final-de-jumanji-pedi-que-que-cortaran-a-kevin-hart-de-la-peli/",
       "description": "Acaba de llegar a los cines Jumanji: Mundo Abierto, la tercera entrega de este nuevo reinicio de la saga. La cinta, además de cerrar la trilogía protagonizada por Dwayne Johnson y compañía, servirá para poner el punto y final definitivo a la franquicia. O al m",
@@ -748,15 +766,6 @@
       "source": "Hipertextual",
       "category": "Entretenimiento",
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/1rXrw3yvrZZPIx5HIrF2sQ5qzRO.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1"
-    },
-    {
-      "title": "Trinidad y Tobago rompe relaciones diplomáticas con Cuba - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHpQRE92NzNmbVdEQ05xWkNONlFaNjMxdW1XRmt5WEl4VTBhak9xSUFmdEtMXzBxaTFNYVRWZ2tObXk2WHVlcTk5VzdSWF9MQmpFZUVBNUdOTWVTTDViWGF0UEVkODVuVTJrYm4zcUtoMVA4Q3V0WGRHODdmNXVBSFJrdmdJN2wzXzNSYTVYajhrd3VzWUwxQmhR0gGaAUFVX3lxTE5ob1JHUFlncFVuM3phNHFCUk5lNGVweElkS0lMTGpKZHhVMWFQdTNqZXUxMmlPWlFOcXhLMS10c0o1Y1dvMENCeGpJSFdyTEpsVzZkbEpmbkpnTThFeU1ybzZheHFrWkotV2Vfb292dVdZS0FRNmV6ZXhHVDBVMXBFMUwydEZEeDBESWNzaHRpVHk3UFVoTm9HWHc?oc=5",
-      "description": "Trinidad y Tobago rompe relaciones diplomáticas con Cuba&nbsp;&nbsp;DW.comTrinidad y Tobago retirará a sus diplomáticos de La Habana y Cuba acusa “total sumisión hacia la política estadounidense”&nbsp;&nbsp;CNN en EspañolAislan más a Cuba: Trinidad y Tobago re",
-      "pubDate": "2026-12-25T05:50:14Z",
-      "source": "Google News MX",
-      "category": "México",
-      "thumbnail": null
     },
     {
       "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
@@ -768,40 +777,40 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733d/live/a49b50d0-fd71-11f1-877b-65256a03e0ed.jpg"
     },
     {
-      "title": "¡Navidad helada! Activan Alerta Amarilla por bajas temperaturas en 6 alcaldías de CDMX - UnoTV",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVEJBanQ1MF8wTWxpaDFLS1Z5ZzNIOER0dzNyM3B4eWh0RkJ0Wlk5TjZTNVZiTlk0ZzFCZjUzTXp2VGw2N3hqanBUbzZWSTJ0bW9wNHR2MzYzTDdqcDFOLS1idERGRGdBeHVodXhiLTJqN09jdUFmOWZubUFPanEyT1dVdFJ3MGlFWkNsT1pETXl0UUpzb015SXZrWXRmNWgtN2RHel9JenV3NXU0b25aRWxCcjZKVzdYNi1tSGFUem5lbzdzUmMxbmFwdWNjak5i?oc=5",
-      "description": "¡Navidad helada! Activan Alerta Amarilla por bajas temperaturas en 6 alcaldías de CDMX&nbsp;&nbsp;UnoTVTras Navidad, CDMX activa doble alerta por bajas temperaturas; estas alcaldías esperan temperaturas entre 4 y 6 grados&nbsp;&nbsp;El UniversalActivan alerta ",
-      "pubDate": "2026-12-24T20:31:36Z",
+      "title": "Diputados de Morena exigen a FGR judicializar casos de Taddei, Samuel García y Rubén Rocha por corrupción - La Jornada",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTTV1WXQxYUFrZWw2UEQwdkF4TVhNOU5COE1qeFJfcGY4NHBVbjR1OWp0RjVld0tyS2Vpc3pNanc5SmJoU1hGWTNaLVNqQnl1RkRjSnNaNjlGWkV0TFRWQ3ZkU3ZlSzltQ2lqWE5DcXU3VzhPbUo5Wmo3Nk4tOEFQOFdiUlFodXRKck1YV3VWMF9SQnlHRkJYazBLdldoQ2RfWFp1VElPNkZwcnRKeVJyWjk4M3BNQjdKcFVSb0ZpMmo5U0Zrd1VGRVhhZlAtdC1WMm9zSXJtVnNrLWc3QmxaVWR3LVltT08zdnZjTl94T04?oc=5",
+      "description": "Diputados de Morena exigen a FGR judicializar casos de Taddei, Samuel García y Rubén Rocha por corrupción&nbsp;&nbsp;La JornadaQue la justicia alcance a todos&nbsp;&nbsp;El Sol de MéxicoDía Internacional Contra la Corrupción y Fiscalización Superior: de las Ob",
+      "pubDate": "2026-12-25T01:53:00Z",
       "source": "Google News MX",
       "category": "México",
       "thumbnail": null
     },
     {
-      "title": "Un México mejor - Línea Política",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tMFk4WTF2UGNIT3VKdjFRdXhtX3dHVnd4ZXNQTDN6LU9vckZlb0xEWGMxdGVPd3d2cjk3cXVSaWtIQW5NdG45YlJSNmc1Z19RaHh3Uw?oc=5",
-      "description": "Un México mejor&nbsp;&nbsp;Línea Política",
-      "pubDate": "2026-12-24T17:38:49Z",
+      "title": "Mensaje de Navidad de Claudia Sheinbaum para México y migrantes en Estados Unidos - Expansión Política",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkh5VjRINnpBOFRpUTJkYU1KeWFRS3V5UndDeFpxMVZKUTI0ZzJJdWJzVkZqQ2l2ZlA5MTMxTjlFZTRxSWlGWEstMl9ON3AwOWlqZnhncm5OUk9DelJoZ1UxYWR0QWkwUG9VbVAwOHlfSHZGQXlKYlpvVnk2Q2FqTEtBZU9VZnUzVFJlakRQR2xySVFSTmfSAaMBQVVfeXFMT2w3WjlBRWtqdld5a0ZqUGo4M2tibzBtWDRxZEJqenh3UEJOMzJZZzZvMmxuUVd3SlRTVEFxMElqb2dLSFd1dHV2cEZXR0hSYUVseXpQMXBVSklxRXNYRkFueWtWYVB5UTRfN2JPTExKN2x4c1QwcE9uamo2WFpKcFpjTXBiWGh3NS1SSElxaGYwbThhTGhxbWR0YjF4VEdSM3A2aw?oc=5",
+      "description": "Mensaje de Navidad de Claudia Sheinbaum para México y migrantes en Estados Unidos&nbsp;&nbsp;Expansión Política",
+      "pubDate": "2026-12-24T22:31:00Z",
       "source": "Google News",
       "category": "México",
       "thumbnail": null
     },
     {
-      "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-      "link": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
-      "description": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
-      "pubDate": "2026-12-24T12:28:58Z",
-      "source": "BBC Mundo",
-      "category": "Política",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1dae/live/56b2e9f0-ff92-11f1-9dfe-497ae87e6995.png"
+      "title": "Ejército de EU apoyará en la aplicación de la ley de inmigración con aviones y tropas - El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZHRjVXpzQ2E2WDBPMW5pblc0WVFGS3YxbUd4VllsRzA5cjZCVzJ1b0pjd0gxQkowWjNJQUY1NDNUU0FjMUJFdHByY2VwTUhtT21sUEdWdmtXSndudmsyUThWUl9OSnpqN0RVMm1NaTdIY0FKcGlyN2xqVWpBRmhRYXh5Q1RlOGtIMjcxMWdIYWNVWW9lNVk0TGpHbm1URVJxcWx2Z3JfV0dPcGtTeEczT2poNi04SnRPRngtcm9mTUV1Y3VORlVtbGthTm1HRW51QTBUb3U0d3RBUlJzNlpuVGNOX09pNTBmOGNR?oc=5",
+      "description": "Ejército de EU apoyará en la aplicación de la ley de inmigración con aviones y tropas&nbsp;&nbsp;El UniversalAsí serán los vuelos militares que el Pentágono autoriza para apoyar las deportaciones de ICE en 2027: rutas, pasajeros y restricciones&nbsp;&nbsp;Univ",
+      "pubDate": "2026-12-24T21:48:00Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
     },
     {
-      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "link": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
-      "description": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
-      "pubDate": "2026-12-24T11:08:33Z",
-      "source": "BBC Mundo",
-      "category": "Mundo",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0829/live/453b7410-ff8a-11f1-9dfe-497ae87e6995.jpg"
+      "title": "Dan doble golpe a Samuel García: reabren investigaciones y revocan suspensión - Expansión Política",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2JlSFBlaE01Q2djdXVoQ01RR05ockExdF9RX1ZubmV3NnBFUGtQTzU0Mlljc2w5Ry1HRDNWRzV1bmVJdnhfZ21oQ0ljejgwTVNscHR2U3I3d2dBXzVUNGl5d1pkQXk1NFVWZU9PSDlUWnV3NVluUWo5UXA3bUJkZExOeGdtczdvejBOak5GSUJuUElueXdPbXFya3dPRFJDT0hLWUdnbWxGUdIBtwFBVV95cUxNMWJ2RGgxSHhmeFpjY1R2S0htS0ViOWFzb09SNHI4c2c1RDV6dmJEVDlpbWZzR2pheUxfZENjdnVYWjNJV1ZodzdfalhRX2xDMDJVb3lFVkNnMEllbGdkV1k0M25LbEdoWVl0OExXMGNPVmJZbFBFTTFCbHczbVV5c1JwczBITVpmRVNlRDBsbHdkS0NhRjZSZmJEZGp6SjN6Q2x4dzB5al83TUF1MTFZMVFwaTgyWHc?oc=5",
+      "description": "Dan doble golpe a Samuel García: reabren investigaciones y revocan suspensión&nbsp;&nbsp;Expansión Política",
+      "pubDate": "2026-12-24T14:30:00Z",
+      "source": "Google News",
+      "category": "Política",
+      "thumbnail": null
     },
     {
       "title": "¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?",
@@ -844,6 +853,15 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qcXg2bkFidFU0M1BjNmxRRGM0cVdaM2EtSHRTTTN0c2Fob1NzXzYxcGo1VXktYkJ0Q2c3WlhTYm9vU1JRYzdQaWktR3pVOGNYd1VKUVFGM3Y1ZlE3aTc0ZXlPMU04VXF6N0swZE1kd3NxcmpGVjhiU3VlRWk?oc=5",
       "description": "“Aquel que esté de acuerdo con el bloqueo a Cuba no tiene corazón”: Sheinbaum&nbsp;&nbsp;Grupo Animal",
       "pubDate": "2026-12-24T01:37:01Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
+      "title": "Economía de México enfrentará retos por incertidumbre comercial y tensiones internacionales en 2027, revela Vanguard - EL CEO",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUMyVlJ1bEZBbUVBd3BnbnNZNm9GMEtwTzdFR0V5MWlYMDJDekprQXpqV0ZuMkJZaU96YzhMWWhvTkNEMm1hWDctWGVja2pJeGpYWDRIRFZIMnRuVlU4aGhDNC1SWHpSbjZETHhvUUY1YTNWUFgxcE0tajVxWE1OX0IzZENKTmFZVW5LLWg1SUZNaEw2QXdTZmJFV290eWpfelM4eFRn?oc=5",
+      "description": "Economía de México enfrentará retos por incertidumbre comercial y tensiones internacionales en 2027, revela Vanguard&nbsp;&nbsp;EL CEO",
+      "pubDate": "2026-12-23T23:07:03Z",
       "source": "Google News",
       "category": "México",
       "thumbnail": null
@@ -966,6 +984,24 @@
       "thumbnail": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Clint-Eastwood-muere.jpg?fit=1024%2C614&amp;quality=70&amp;strip=all&amp;ssl=1"
     },
     {
+      "title": "Admite CSP que hay exigencias de EU que rebasan ley mexicana - Reforma",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3hhQlI1NHdQSTBtQVZfUUdicWVNOGJielVKM3N0ODJFZ25qdXdzajk2Y0h6TGVxZHBQMHl4eUFkQk9LWkdsYVI4UXhENTZGQ1FWdXI3VW5MdnQ5dFVjbE05QTVCNzJycS0yU1pMOEd0eGl4azdELTdOZDRoelVNRXhNbG1LcFJ0RHIwMmlzcUFZQUtuMXUzd1pR?oc=5",
+      "description": "Admite CSP que hay exigencias de EU que rebasan ley mexicana&nbsp;&nbsp;ReformaClaudia Sheinbaum afirma que EEUU pide en el T-MEC acciones 'con las que no estamos de acuerdo'&nbsp;&nbsp;UnivisionEU exige a México pasar sobre la ley para ratificar el T-MEC&nbsp",
+      "pubDate": "2026-12-22T19:45:04Z",
+      "source": "Google News MX",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
+      "title": "La violencia política se adelanta a las urnas: México entra en la carrera electoral de 2027 bajo amenaza - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTF9SWjhKbG1FekRCSXlCcjRUVDBzWGoyNy1UeFg3czk1OU1wV3V1My1Gb1p4cFFBQVZjenFwTzhRY3hiT0JOODdVZWhpTnR6WVhiQUtucUFCYk5nMU1ERWFib2N4aWRDbWpuZ2xBODNDdmFSeWt0YTZQMmFQWmVPeVFCUkViOVdDSHluQk9tNVlsNldFb0VJdEtQMGU3TXVaMkxpUVdxclJRY21nM1RGcFBJX1pZaW1zQmlteVNpM2VxRC1Gekhtazh0T2Rta0tvb1RkVW4yVDF5MjJnZlHSAfIBQVVfeXFMTlNZVEp5clJjX20zOWxoS0J5LUFfY1NHNnllMWFFQUNNZTlYMlNhS1F5Y05OYS1rN3JaUmU4SDF1LUVWTC1va0F2TDR4Q3Y4XzlxOEdNRVBVV2ZDaXlyNnFwTHNySTAzODRsbVlQZXl1YURrR0ozd2JWQWViaENmV0piVGFZcUJidWxkY2dwWF80cnFJMk5Kd1RGOFBORURLYkVUd1NyREZPYS1MZWxqWVgteEtJbGdpZjA0TzJWdXBKVk9wUnNJTW9lVUFTSm00NnRJeXB0MTVneUlVUExzX3laMHVubEE1ZEc2UlJtUENvdXc?oc=5",
+      "description": "La violencia política se adelanta a las urnas: México entra en la carrera electoral de 2027 bajo amenaza&nbsp;&nbsp;EL PAÍS",
+      "pubDate": "2026-12-22T09:30:00Z",
+      "source": "Google News",
+      "category": "México",
+      "thumbnail": null
+    },
+    {
       "title": "El último aplauso - El Informador",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1RIUDhMM1g3dVdwekpjRjhranRyTzl1d0NHVWhqZ2I4SmdyYnpjYWRWOVNhTkc2QWdiM2VKRlNzNWc1SEQyeFFSMVI4MTBtRDVoVXg3SVQwakg3elJCZnl3SGV5aTZfM29BNnR5elRWeGpNNzNkR3pSbkkyd1lhTnU5S2gwbjRqN0tz0gGQAUFVX3lxTE0wOVE3bFdDSGxtcmd6RE5TUGZSSU4wV2ZpcGdVNHM2VzR5dVFSOGszcTZDR2xONkthSmt6UXI2N0U4c1pCMDM2eGlDT2JCMElTN1M3S2NPbjQ5ZHZmY2d2dU9KVUkwclk2bVBnenRXN2Z5SkRxRk1PcF9pS0hLUk1DeDJzZlVPSl9PaloyalByVQ?oc=5",
       "description": "El último aplauso&nbsp;&nbsp;El Informador",
@@ -1020,9 +1056,9 @@
       "thumbnail": null
     },
     {
-      "title": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos - Milenio",
+      "title": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos - MILENIO",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY092SmNOd1Z4VmRDMjVTMUVjWWNRQWlNUXpXU3NQMlk0blJaa3lvTThOeG1SX0lkOWJ6Ri1NLXBHMGxpclpPbmZqQmR2b0ZmczZrekItdUR0aXoxM01UeWhpcFFjX1ZSc21NU2FZYWdhSzRlU3JsT0NZajZ2OURnTnI2NE9kYUl3ZFl2ZERVY0lqc3JrUzFRLXcxeWdra1duNzc0MWtuc3pjWDjSAasBQVVfeXFMUEY3X2t4SVNvNUpSSm5BVzgwMDB0eGc3TXNXU2x1Z0Rmdi1tbENmMWZKaVpNRVRNZV9iNXZxTFNqcUpSXzRPaEFvMzZ4eTBWMktKUVBudWJhUWV6UnAxekJxQWJ6TWJNQk8tY21rT3RoNUU2VGczR3R2ckxCWUVwXzBFaG5GamRyb21ScWlRcnJzeFFlYWNPQ2dJeUYzZUpGMXZ5cTdheDhCR1pJ?oc=5",
-      "description": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos&nbsp;&nbsp;Milenio",
+      "description": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos&nbsp;&nbsp;MILENIO",
       "pubDate": "2026-12-03T08:00:00Z",
       "source": "Google News",
       "category": "Entretenimiento",
@@ -1042,42 +1078,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeUo0WEduaEJXMFJiYWVkWFdySEt3bGluc1cwV2hsNXR4NXZFMzBnWG9NcmJLZzNiTlVaeVBFZ196RGRBaVplVE1wNWE4dkpUXzNxMkxRUllpNVd5MEZXZ2l4ZnJja2M2WVUza08xUHlXT3gxRzlfOVJCbnBNS3VfQXo1X1Nod1NFYTg4bUc5N3JTZEtibEJwaC1MZ3VWOE5JZ3NIbEUwWkJjLXBkaVRYeDYzOXpHREdRUU5IY3hscUM5Q3J1NF9tWDRJd0g?oc=5",
       "description": "La Plancha tendrá cine navideño gratis bajo las estrellas&nbsp;&nbsp;El Heraldo de México",
       "pubDate": "2026-12-02T15:40:15Z",
-      "source": "Google News",
-      "category": "México",
-      "thumbnail": null
-    },
-    {
-      "title": "Lilian Rincón: la venezolana detrás de Siri AI de Apple - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE50RDg1eU5uTElvOFRzdy1fLU12R1N6UzJ2cEZJZEw5bmRzV0dKYmY2U1RoeWFtRHdZeWljOGRLN256ejRtNlV3NWJkZTlzTV9KR2VQNmlnYW1qNGJrS2dmeFdVaGhEcVVvLXY3RFA1SXpRZ0NPRlNEY3h1T0lFS3FuNW1IdTFDYjdjWEdR?oc=5",
-      "description": "Lilian Rincón: la venezolana detrás de Siri AI de Apple&nbsp;&nbsp;El Ecosistema Startup",
-      "pubDate": "2026-11-29T08:00:00Z",
-      "source": "Google News",
-      "category": "Tech",
-      "thumbnail": null
-    },
-    {
-      "title": "Frida Kahlo: El Musical llegará al cine y anuncia presentación en Las Vegas para 2027 - Récord",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR0hjZUxCNmQ4emhqM3hMZTB3WnFhazNYMkNsZXltNUpOTTYzOEZtUS1Wbjl2R21vVVJieVU3d0Y1b1ZHa0dRRnh6WUE3LU1saEdFbFJvS3NCLWUxWkdaSVotd2ZYazQxbS1sZVNDZkV4eUFxXzlzOTNKSEJuUnc3S1g5UktYWjBzM0tndjVpZ0tfX2xQa1NoSmdzdGdFZkZBZDNkV0dQa2xSWDg5Uzh6RGdTeXBWTWl2RUtqZ1FSb3JVUXN1SmdtNFFXUHBoc0tfY1UtdlFB?oc=5",
-      "description": "Frida Kahlo: El Musical llegará al cine y anuncia presentación en Las Vegas para 2027&nbsp;&nbsp;Récord",
-      "pubDate": "2026-11-25T08:00:00Z",
-      "source": "Google News",
-      "category": "Entretenimiento",
-      "thumbnail": null
-    },
-    {
-      "title": "Festival Internacional de Cine y Creatividad Los Cabos 2026: películas, homenajes y más en el paraíso mexicano - UnoTV",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcUNQbzdTUFZ6LTl4Z0c0NkZFUkE4WkYyRXFwSnF6NWg3VW00T2pnaXpIZ2JUQ1Nhdmc3YWVtTHotX1hoYnVXTGVidlNBc2lzVlpEbndta2twR1V3d1BzXzc0eXBxM3ktWF9UY2wxX1I5VjJ6Szl6dXhoTDB1Ri1JaFh5V3NFMEk3MzlwNHZoRnhOTVRjb3JYOFQ0NHBpRjd3ZVZGdFdraTJNUGVIeDFWVC0yb1Fub2gyV0FpdUw4NTIySGdCZDF0OGpiZmZreUg1QVU1Ni1QTVVRRFRRM1Jzdw?oc=5",
-      "description": "Festival Internacional de Cine y Creatividad Los Cabos 2026: películas, homenajes y más en el paraíso mexicano&nbsp;&nbsp;UnoTV",
-      "pubDate": "2026-11-23T08:00:00Z",
-      "source": "Google News",
-      "category": "Entretenimiento",
-      "thumbnail": null
-    },
-    {
-      "title": "México fortalece su acción climática con una política nacional de adaptación, mayor transparencia y financiamiento sostenible - Gob MX",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ1BjTlk3ei0xZ3VCaVV2RE1vRFJtTG42cnRMLU8zM0pHT3pPS3V6ZV9NNkZmaDZCRjJMNXZxVUprNFIxRHRDX2tlXzJzaVhOLUxZZkhCYmFpdnh6VHgwTjlERWduYkpCZVRwSE5PMDV0RFFSWnY0X2VvV09ER0UyYTVzaDBodkc3Uk9uTjhEQzVfb1lKdl9HazJaZndDWUtnbVBKMjRTQWozWVUyQ0x0YkJUXzNkMWxyaVN3WHFZMnpyZ3NIckZaQzYtSVRKUjVpWUhGQlhOQml4bEk4MnIyM0VYb3B0cmRvUm40cnVfeWlpbmhMVmhtU3dUT1A?oc=5",
-      "description": "México fortalece su acción climática con una política nacional de adaptación, mayor transparencia y financiamiento sostenible&nbsp;&nbsp;Gob MX",
-      "pubDate": "2026-10-31T00:00:14Z",
       "source": "Google News",
       "category": "México",
       "thumbnail": null
